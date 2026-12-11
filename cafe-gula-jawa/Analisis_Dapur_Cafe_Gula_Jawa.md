@@ -135,8 +135,8 @@ Tanpa harga. Kecocokan: Sesuai = produk Odoo sama dengan yang dimodelkan; Mendek
 | 11 | GTR1017 | GETRA Double Adjusted Wall Shelves 1000x320x580 mm | 1 | Mendekati | open cabinet atas di atas meja prep ±700 mm; perlu custom |
 | 12 | PTY1092 | Rak Piring 4 Tier | 1 | Mendekati | rak piring 2 tingkat menggantung; di Odoo tanpa foto |
 | 13 | — | (meja piring kotor dibuang dari layout) | — | — | |
-| 14 | HKAHOOD | Exhaust Hood Custom | 1 | Custom | ±2.780 × 850 mm |
-| 15 | MUH1006 | Blower 24 inch, 2.2kw | 1 | Pelengkap | untuk hood |
+| 14 | HKAHOOD | Exhaust Hood Custom | 1 | Custom | ±2.820 × 850 × 550 mm, profil miring depan seperti hood Bu Rini |
+| 15 | MUH1006 | Blower 24 inch, 2.2kw | 1 | Pelengkap | acuan; layout memakai axial fan 16 inci (Ø406 mm), SKU fan 16 inci perlu dipilih admin |
 | 16 | PTY | Instalasi Kitchen Ducting 3 Meter (Exhaust Hood) | 1 paket (3 riser + jalur utama + end ducting 500 mm di luar) | Pelengkap | BJLS kotak, 1 lubang dinding kanan; panjang disesuaikan |
 | 17 | GEA0221 | S/S Commercial Refrigerated Cabinet Upright Chiller GEA URC-550-2DX | 1 | Mendekati | dimensi tidak ada di Odoo |
 | 18B | GTR3017 / GTR1017 | Wall shelves stainless (acuan open cabinet atas dinding kanan) | 1 | Custom | ±1.020 × 300 × 650; sama jenisnya dengan open cabinet atas sink |
