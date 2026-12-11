@@ -1,0 +1,19 @@
+# Catatan tetap untuk proyek layout dapur (PureTray / PT Asamerta Harapan Abadi)
+
+Aturan ini dari pemilik proyek. Terapkan setiap kali membuat layout, jangan menunggu diingatkan.
+
+## Hood dan ducting (standar, dari layout Bu Rini; acuan: `bu-rini/3d/Layout_3D_Dapur_Bu_Rini_v52_LKT_edit_mandiri.html`, bagian "Ducting hood BJLS kotak")
+- Ducting kotak BJLS (plat baja lapis seng, warna abu kebiruan, flens siku), bukan pipa bulat.
+- Susunan: 3 riser 35 × 35 cm dari hood naik ke 1 jalur utama, jalur utama menembus dinding lewat 1 lubang (bukan 3 lubang), di luar dinding ada axial fan, lalu end ducting 0,5 m sesudah fan.
+- Bingkai penutup celah di sisi dalam dinding dan pelat dudukan di sisi luar.
+- Ukuran jalur utama standar 50 × 50 cm; sesuaikan bila plafon rendah atau ada balok. Ukuran fan menyesuaikan kebutuhan (Bu Rini 20 inci).
+- Bentuk hood: ikuti hood Bu Rini, kecuali pemilik minta profil lain. Untuk Cafe Gulo Jowo (Ibu Hasta): hood tinggi belakang 50 cm dan depan 25 cm, bawah miring dari belakang ke depan, atas lurus; fan 16 inci; lebar jalur utama 70 cm; riser digeser sejauh mungkin ke kiri (balok plafon di x = 0).
+- Ucapan "ducting" berarti seluruh rangkaian itu, bukan pipa bulat di dinding.
+
+## Aturan umum
+- Odoo hanya dibaca, jangan menulis ke Odoo. Jangan kirim apa pun ke luar tanpa perintah.
+- Dokumen internal berisi harga atau margin tidak boleh masuk layout atau materi untuk pelanggan.
+- Produk di layout harus merujuk produk Odoo (kode, foto, dimensi) supaya admin bisa membuat SO. Pakai foto Odoo; render 3D hanya bila tidak ada foto.
+- Layout 3D: tidak ada teks saat pertama dibuka (label lewat menu), tidak ada tombol di kanan bawah, UI rapi dengan sedikit tombol, tiap alat bisa diklik dan menampilkan info dengan foto. Sentuh: 1 jari putar, 2 jari geser, cubit zoom; mouse: kiri putar, Shift/kanan geser, roda zoom.
+- Terapkan instruksi pemilik secara harfiah; jangan menukar posisi alat atas inisiatif sendiri.
+- Balas dalam bahasa Indonesia, ringkas. Kirim file dengan SendUserFile, termasuk file HTML bersama zip.

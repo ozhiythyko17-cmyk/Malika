@@ -1,8 +1,8 @@
 # Bahan penawaran: Cafe Gulo Jowo (Ibu Hasta), draft S00482
 
-Untuk sesi admin/penawaran. Berasal dari layout 3D rekomendasi **v21** (file `Layout_3D_Dapur_Cafe_Gula_Jawa_REKOMENDASI_v21.html` dan zip Netlify di folder induk) dan dokumen `Analisis_Dapur_Cafe_Gula_Jawa.md` bagian 7. Dokumen ini tanpa harga; harga dan HPP diisi admin.
+Untuk sesi admin/penawaran. Berasal dari layout 3D rekomendasi **v22** (file `Layout_3D_Dapur_Cafe_Gula_Jawa_REKOMENDASI_v22.html` dan zip Netlify di folder induk) dan dokumen `Analisis_Dapur_Cafe_Gula_Jawa.md` bagian 7. Dokumen ini tanpa harga; harga dan HPP diisi admin.
 
-Catatan: layout masih bisa direvisi pemilik proyek. Qty dan ukuran di bawah mengikuti v21.
+Catatan: layout masih bisa direvisi pemilik proyek. Qty dan ukuran di bawah mengikuti v22.
 
 ## A. Daftar item (kode Odoo, qty)
 
@@ -48,7 +48,7 @@ Sesuai koreksi user: render hanya untuk barang custom yang tidak punya foto prod
 | Open cabinet atas di atas sink | 1 | ±1.200 × 300 × 650 mm | stainless, tanpa pintu, 1 rak, bawah 1.550 mm dari lantai | GTR3017 (rak dinding 2 tingkat; bentuk kabinet perlu custom) | (pakai foto produk Odoo) |
 | Open cabinet atas di atas meja prep | 1 | ±700 × 300 × 650 mm | stainless, tanpa pintu, 1 rak, bawah 1.550 mm | GTR1017 (1.000 × 320 × 580; dipotong atau custom) | (pakai foto produk Odoo) |
 | Open cabinet atas di dinding kanan | 1 | ±1.020 × 300 × 650 mm | stainless, tanpa pintu, 1 rak, bawah 1.550 mm | GTR3017/GTR1017 | (pakai foto produk Odoo) |
-| Exhaust hood + ducting BJLS kotak + axial fan | 1 paket | hood ±2.820 × 850 mm, tinggi belakang 500 / depan 250 mm (bawah miring dari belakang ke depan, atas lurus, atas 2.300 mm dari lantai); 3 riser 350 × 350; jalur utama 500 × 300; fan 16 inci Ø406; end ducting bulat Ø406 × 500 mm di luar | hood stainless profil miring depan dengan filter baffle; ducting plat baja lapis seng (BJLS) berflens; 1 lubang dinding kanan; axial fan 16 inci | HKAHOOD (hood), PTY (ducting), MUH1006 (acuan blower; fan 16 inci SKU belum ditentukan) | hood.png |
+| Exhaust hood + ducting BJLS kotak + axial fan | 1 paket | hood ±2.820 × 850 mm, tinggi belakang 500 / depan 250 mm (bawah miring dari belakang ke depan, atas lurus, atas 2.300 mm dari lantai); 3 riser 350 × 350; jalur utama 700 × 300; fan 16 inci Ø406; end ducting bulat Ø406 × 500 mm di luar | hood stainless profil miring depan dengan filter baffle; ducting plat baja lapis seng (BJLS) berflens; 1 lubang dinding kanan; axial fan 16 inci | HKAHOOD (hood), PTY (ducting), MUH1006 (acuan blower; fan 16 inci SKU belum ditentukan) | hood.png |
 | Gas noodle cooker top table 4 basket | 1 | ±600 × 550 × 400 mm | stainless, 4 basket, gas tekanan rendah (2.800 Pa), kran pengisi air | PTY1191 (tanpa foto/dimensi); alternatif GTR2144, GTR1003 (6 basket) | noodle.png |
 | Deep fryer gas top table | 1 | ±550 × 520 × 400 mm (perkiraan) | 2 tangki, tipe GETRA GF-73 | GTR2195 (foto Odoo ada; alternatif GTR2194, GTR2196, GTR2197) | (pakai foto produk Odoo) |
 
