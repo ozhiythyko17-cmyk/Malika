@@ -8,7 +8,7 @@ Aturan ini dari pemilik proyek. Terapkan setiap kali membuat layout, jangan menu
 - End ducting (acuan: `bu-rini/3d` v53 dan dokumen `Ducting_Fresh_Air_Bu_Rini`): duct PERSEGI, bukan bulat. Panjang 50 cm menutup fan, sisi atas lebih panjang dari sisi bawah (Bu Rini fresh air: atas 50, bawah 35; exhaust 20 inci: atas 68, bawah 38, lebar 74), ujung dipotong miring, sisi samping trapesium, tanpa jaring atau besi kecil di mulutnya, bingkai di dinding. Tujuannya fan tidak terlihat, terlindung hujan dan debu, rapi. Ukuran penampang menyesuaikan fan (16 inci: 50 cm).
 - Bingkai penutup celah di sisi dalam dinding dan pelat dudukan di sisi luar.
 - Ukuran jalur utama standar 50 × 50 cm; sesuaikan bila plafon rendah atau ada balok. Ukuran fan menyesuaikan kebutuhan (Bu Rini 20 inci).
-- Bentuk hood: ikuti hood Bu Rini, kecuali pemilik minta profil lain. Untuk Cafe Gulo Jowo (Ibu Hasta): hood tinggi belakang 50 cm dan depan 25 cm, bawah miring dari belakang ke depan, atas lurus; fan 16 inci dengan end ducting persegi 50 × 46 cm (atas 50, bawah 35); seluruh ducting (riser dan jalur utama) 35 × 35 cm; riser digeser sejauh mungkin ke kiri (balok plafon di x = 0).
+- Bentuk hood: ikuti hood Bu Rini, kecuali pemilik minta profil lain. Untuk Cafe Gulo Jowo (Ibu Hasta): hood tinggi belakang 50 cm dan depan 25 cm, bawah miring dari belakang ke depan, atas lurus; fan 16 inci dengan end ducting persegi 50 × 46 cm (atas 50, bawah 35); seluruh ducting (riser dan jalur utama) 35 × 35 cm; 2 riser (bukan 3, jangan dempet-dempetan) digeser sejauh mungkin ke kiri (balok plafon di x = 0); fan exhaust SELALU 16 inci (ADC006 di Odoo), jangan tulis blower 24 inci.
 - Ucapan "ducting" berarti seluruh rangkaian itu, bukan pipa bulat di dinding.
 
 ## Aturan umum
