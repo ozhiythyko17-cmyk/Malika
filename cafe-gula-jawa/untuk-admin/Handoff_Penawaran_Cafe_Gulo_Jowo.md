@@ -1,8 +1,8 @@
 # Bahan penawaran: Cafe Gulo Jowo (Ibu Hasta), draft S00482
 
-Untuk sesi admin/penawaran. Berasal dari layout 3D rekomendasi **v19** (file `Layout_3D_Dapur_Cafe_Gula_Jawa_REKOMENDASI_v19.html` dan zip Netlify di folder induk) dan dokumen `Analisis_Dapur_Cafe_Gula_Jawa.md` bagian 7. Dokumen ini tanpa harga; harga dan HPP diisi admin.
+Untuk sesi admin/penawaran. Berasal dari layout 3D rekomendasi **v20** (file `Layout_3D_Dapur_Cafe_Gula_Jawa_REKOMENDASI_v20.html` dan zip Netlify di folder induk) dan dokumen `Analisis_Dapur_Cafe_Gula_Jawa.md` bagian 7. Dokumen ini tanpa harga; harga dan HPP diisi admin.
 
-Catatan: layout masih bisa direvisi pemilik proyek. Qty dan ukuran di bawah mengikuti v19.
+Catatan: layout masih bisa direvisi pemilik proyek. Qty dan ukuran di bawah mengikuti v20.
 
 ## A. Daftar item (kode Odoo, qty)
 
