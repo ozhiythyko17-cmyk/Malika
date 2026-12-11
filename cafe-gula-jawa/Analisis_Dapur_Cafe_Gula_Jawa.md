@@ -1,5 +1,5 @@
 # Analisis Dapur Cafe Gula Jawa, Sidoarjo
-Bahan presentasi (disimpan lengkap; versi slide akan dibuat saat diminta). Versi 5: jalur masak 2 × Crown KS-01, stove 2 tungku, dan deep fryer top table; kabinet bawah tertutup menyambung sink; freezer box dan rak existing dipertahankan.
+Bahan presentasi (disimpan lengkap; versi slide akan dibuat saat diminta). Versi 7: referensi produk memakai data dan foto Odoo (KT-01, STV-2, dll.); daya kompor dikoreksi sesuai Odoo.
 
 Dasar analisis: model 3D kondisi existing (v26), foto survey, dan data ukuran dari survey. Ini bukan hasil pengamatan operasional langsung. Tanda **[perkiraan]** berarti angkanya perkiraan saya, belum diukur atau diverifikasi.
 
@@ -56,72 +56,85 @@ Perabot menempati sekitar **45% luas lantai** (±5,7 m² dari 12,6 m²). Lorong 
 
 Satu tungku ±3,3–3,8 kW. Empat tungku ≈ **13–15 kW**. Tipe kompor tanam dan Rinnai di dapur ini belum dipastikan.
 
-Kwali Range KS-01 (Crown Horeca): kompor wok 1 tungku tekanan tinggi, ±520 × 600 × 760 mm, burner Ø340 mm. Daya dari kamu: **50 kW** (±43.000 kkal/jam); tidak tercantum di sumber yang saya temukan. Satu KS-01 ≈ 13–15 tungku Rinnai, atau ±3,5 kali panas total 4 tungku existing.
+Peralatan baru yang diusulkan (data dari Odoo, sumber utama):
+| Produk (kode Odoo) | Tekanan | Daya / konsumsi | Dimensi |
+|---|---|---|---|
+| Crown KT-01 (CRW-1040) | tekanan tinggi, LPG | tidak dicantumkan di Odoo | 43 × 52 × 60 cm, 10 kg, burner Ø310 mm |
+| Crown KS-01 (CRW-1039, seri sama, acuan) | 5.000 Pa (high pressure) | 27.296 BTU/jam ≈ **8,0 kW** | 510 × 600 × 690 mm, 12 kg |
+| Crown STV-2 (CRW-1030) | 2.800 Pa (low pressure) | 30.000 BTU/jam × 2 ≈ 8,8 kW per tungku (17,6 kW total); LPG 0,56 m³/jam | 305 × 702 × 349 mm; stand opsional 308 × 689 × 587 mm; 34 kg |
+| Deep fryer top table GETRA GF-73 (GTR2195) | belum ada | belum ada di Odoo | belum ada di Odoo |
+
+**Koreksi:** angka "50 kW" untuk KS-01 yang disebut pemilik proyek berbeda dengan data Odoo (≈ 8,0 kW). Analisis sebelumnya yang memakai 50 kW (dua wok = 100 kW) tidak berlaku bila data Odoo benar. Konfirmasi ke supplier. Sebagai gambaran, bila KT-01 sekelas KS-01 (≈ 8 kW), dua unit ≈ 16 kW; bersama STV-2 (17,6 kW) jalur masak baru ≈ 34 kW, sekitar 2,3 kali panas 4 tungku existing (±13–15 kW), belum termasuk deep fryer.
 
 ### 5.2 Tekanan gas
 - Tidak ada angka Pa untuk kompor di dapur ini (angka dari PIC belum ada).
 - Spesifikasi Rinnai hanya menulis "low pressure". Regulator LPG tekanan rendah SNI 7369:2008 dibatasi maks **5 kPa**; tekanan tinggi maks **220 kPa**.
 - Acuan 2.800 Pa saya pakai sebagai patokan kasar saja, belum terverifikasi.
 - Panas keluar kira-kira sebanding dengan akar tekanan: 2.800 Pa = 100%, 2.000 = ±85%, 1.500 = ±73%, 1.000 = ±60%, 500 = ±42%.
-- Konsumsi gas (nilai kalor LPG ±46 MJ/kg, patokan umum): 1 tungku 3,5 kW ≈ 0,27 kg/jam; 4 tungku ≈ 1,1 kg/jam; 1 KS-01 50 kW ≈ 3,9 kg/jam.
-- Penguapan tabung 12 kg yang terus-menerus kira-kira 1–1,5 kg/jam **[patokan umum, belum diverifikasi]**. Tabung tidak sanggup menyuplai KS-01 di api penuh. Saat ramai, tabung berembun dan tekanan turun.
+- Konsumsi gas (nilai kalor LPG ±46 MJ/kg, patokan umum): 1 tungku 3,5 kW ≈ 0,27 kg/jam; 4 tungku ≈ 1,1 kg/jam. Jalur masak baru ≈ 34 kW (belum termasuk fryer) ≈ 2,6 kg/jam di api penuh (perkiraan; bila KT-01 ≈ 8 kW).
+- Penguapan tabung 12 kg yang terus-menerus kira-kira 1–1,5 kg/jam **[patokan umum, belum diverifikasi]**. Untuk ≈ 2,6 kg/jam perlu minimal 2 tabung dalam manifold (atau suplai terpusat), dengan regulator sesuai tekanan masing-masing kompor.
 - Pengukuran yang disarankan: tekanan dinamis di ujung selang tiap kompor dengan semua tungku menyala, tekanan keluar regulator, panjang dan diameter selang, jumlah percabangan, ukuran tabung.
 
-## 6. Layout rekomendasi (file 3D: REKOMENDASI v5)
-Arahan dari pemilik proyek: perabot existing boleh diganti, termasuk kompor yang jelas menghambat. Freezer lama tidak dibuang dan freezer upright tidak dipakai. Posisi rak besi tetap. Dinding belakang dari exhaust sampai dinding kiri: kabinet bawah tertutup biasa yang menyambung dengan sink, open cabinet di atas, dan rak piring di atas sink di bawah kabinet. Kompor tidak banyak: 2 unit Crown KS-01 (disebut "KT-01"), kompor stove 2 tungku Crown, dan deep fryer gas top table.
+## 6. Layout rekomendasi (file 3D: REKOMENDASI v7)
+Arahan dari pemilik proyek: perabot existing boleh diganti, termasuk kompor yang jelas menghambat. Freezer lama tidak dibuang dan freezer upright tidak dipakai. Posisi rak besi tetap. Dinding belakang dari exhaust sampai dinding kiri: kabinet bawah tertutup biasa yang menyambung dengan sink, open cabinet di atas, dan rak piring di atas sink di bawah kabinet. Kompor tidak banyak: 2 unit Crown KT-01, kompor stove 2 tungku Crown, dan deep fryer gas top table. Referensi produk memakai data dan foto dari Odoo.
 
-Di file 3D, tiap produk bisa diklik (atau diketuk di HP) untuk melihat render, ukuran, fungsi, alasan penempatan, catatan, dan kebutuhan utilitasnya. Layout kondisi existing versi terakhir disimpan terpisah (EXISTING FINAL v26).
+Di file 3D, tiap produk bisa diklik (atau diketuk di HP) untuk melihat foto produk dari Odoo, kode dan nama Odoo, qty, tingkat kecocokan, ukuran, fungsi, alasan penempatan, catatan, dan kebutuhan utilitas. Layout kondisi existing versi terakhir disimpan terpisah (EXISTING FINAL v26).
 
 Prinsip: pisahkan zona sehingga alur berjalan dari kiri-depan (penerimaan) ke belakang (cuci, prep, masak) ke kanan-depan (plating dan serah-terima).
 
 | Zona | Isi | Ukuran |
 |---|---|---|
-| Penerimaan dan gudang (depan kiri) | rak besi 5 susun existing (posisi tetap), chiller upright stainless (menggantikan kulkas rumah tangga) rapat ke meja counter | rak 896 × 400 × 1.500; chiller ±600 × 700 × 1.900 |
-| Cuci dan prep (dinding belakang sisi kiri dan dinding kiri) | meja cuci stainless 2 bak; **kabinet bawah tertutup** (2 pintu) menyambung sink dengan top menerus; **open cabinet atas** (bawah 1.550 mm); **rak piring 2 tingkat** di atas sink di bawah kabinet atas; meja piring kotor di bawah jendela kiri; satu tong sampah | meja cuci 1.200 × 600 × 850; kabinet bawah ±800 × 600 × 850; open cabinet atas 1.200 + ±720 × 300 × 650; rak piring ±1.040 × 260; meja piring kotor 700 × 500 × 800 |
-| Masak (belakang kanan) | **2 unit Crown KS-01** (wok tekanan tinggi, 50 kW per unit), **kompor stove 2 tungku Crown** di atas meja stainless, **deep fryer gas top table** di atas meja stainless; semua di bawah satu exhaust hood ±2.740 × 950 mm dengan saluran ke plafon | KS-01 ±520 × 600 × 760 (×2); stove ±720 × 400 × 120 di atas meja 780 × 600 × 850; fryer ±600 × 600 × 300 di atas meja 650 × 600 × 850 |
+| Penerimaan dan gudang (depan kiri) | rak besi 5 susun existing (posisi tetap), chiller upright stainless rapat ke meja counter | rak 896 × 400 × 1.500; chiller ±600 × 700 × 1.900 (perkiraan) |
+| Cuci dan prep (dinding belakang sisi kiri dan dinding kiri) | meja cuci stainless 2 bak; kabinet bawah tertutup (2 pintu) menyambung sink dengan top menerus; open cabinet atas (bawah 1.550 mm); rak piring 2 tingkat di atas sink; meja piring kotor di bawah jendela kiri; satu tong sampah | meja cuci 1.200 × 600 × 850; kabinet bawah ±800 × 600 × 850; open cabinet atas 1.200 + ±720 × 300 × 650; rak piring ±1.040 × 260; meja piring kotor 700 × 500 × 800 |
+| Masak (belakang kanan) | 2 unit Crown KT-01 (43 × 52 × 60 cm), Crown STV-2 di atas stand (702 × 305 × 349 + stand 587), deep fryer top table di atas meja stainless; satu exhaust hood ±2.400 × 850 mm dengan saluran ke plafon; satu tong sampah di ujung | |
 | Plating dan serah-terima (depan kanan) | meja counter existing (top kayu) dan jendela lipat, pass warmer opsional | 2.000 × 700 × 1.000 |
 | Penyimpanan beku | freezer box 300 L existing tetap di belakang meja counter, menempel dinding kanan | ±1.114 × 616 × 847 |
 
-Yang berubah dibanding kondisi existing:
-- Kompor tanam 2 tungku, meja kompor, dan kompor Rinnai 2 tungku di pojok diganti jalur masak Crown di bawah satu hood.
-- Meja belakang 3,9 m diganti meja cuci stainless, kabinet bawah, dan jalur masak.
-- Kulkas rumah tangga diganti chiller upright stainless.
-
-Hal yang perlu dipertimbangkan sebagai konsekuensi arahan di atas:
-- **Dua KS-01 = 100 kW (±7,8 kg gas per jam di api penuh, perkiraan).** Satu tabung 12 kg hanya bertahan ±1,5 jam, dan penguapan satu tabung tidak mencukupi. Perlu suplai gas besar (manifold beberapa tabung atau suplai terpusat di luar dapur), regulator tekanan tinggi, hood dan hisapan yang dihitung ulang, serta udara pengganti. Panas ruangan 12,6 m² akan sangat tinggi.
-- Tipe "KT-01" dan tipe Crown untuk kompor stove 2 tungku dan deep fryer tidak ditemukan di sumber; ukuran di model memakai KS-01 dan acuan produk sejenis. Konfirmasi tipe dan ukurannya.
-- **Pintu kanan tetap tertutup freezer box.** Jalur keluar kedua tidak tersedia, padahal ada gas bertekanan tinggi di ruangan. Alternatif: geser freezer box agar pintu kanan bebas.
+Hal yang perlu dipertimbangkan:
+- **Pintu kanan tetap tertutup freezer box.** Jalur keluar kedua tidak tersedia, padahal ada gas di ruangan. Alternatif: geser freezer box agar pintu kanan bebas.
 - **Akses deep fryer terbatas** karena freezer box menempati sisi depannya.
 - **Tidak ada pendingin di area prep.** Bahan dingin hanya di chiller upright di depan, ±2 m dari wok.
-- Bahan kabinet belum dipastikan; di model dibuat stainless. Open cabinet atas tanpa pintu menuntut penataan yang rapi dan mudah dibersihkan.
-- Detektor gas, katup tutup darurat, dan APAR atau sistem pemadam di saluran hood.
+- Dimensi dan daya deep fryer, serta dimensi chiller upright, tidak ada di Odoo; ukuran di model perkiraan.
+- Daya KT-01 tidak ada di Odoo; angka 50 kW dari pemilik proyek tidak cocok dengan data KS-01 di Odoo (≈ 8 kW). Konfirmasi ke supplier sebelum menghitung gas dan hood.
+- Hood dan kapasitas hisap dihitung ulang untuk beban panas jalur masak baru (≈ 34 kW tanpa fryer, bila KT-01 ≈ 8 kW), plus udara pengganti.
+- Detektor gas, katup tutup darurat, dan sistem pemadam di saluran hood tidak ada padanannya di Odoo (lihat bagian 7).
 
-## 7. Daftar peralatan untuk penawaran (rekomendasi)
-| No | Item | Qty | Catatan |
-|---|---|---|---|
-| 1 | Meja cuci stainless 2 bak 1.200 × 600 × 850 + keran | 1 | bak ±420 × 400 × 200 **[perkiraan]** |
-| 2 | Kabinet bawah tertutup ±800 × 600 × 850, 2 pintu, top stainless menerus dengan sink | 1 | bahan stainless (asumsi) |
-| 3 | Open cabinet atas 1.200 × 300 × 650 (di atas sink) | 1 | bawah 1.550 mm |
-| 4 | Open cabinet atas ±720 × 300 × 650 | 1 | bawah 1.550 mm |
-| 5 | Rak piring stainless 2 tingkat ±1.040 × 260 | 1 | menggantung di bawah kabinet atas, di atas sink |
-| 6 | Meja piring kotor 700 × 500 × 800 | 1 | |
-| 7 | Crown KS-01 kompor wok high pressure (50 kW) + regulator tekanan tinggi | 2 | ±520 × 600 × 760; tipe "KT-01" dikonfirmasi |
-| 8 | Kompor stove 2 tungku Crown ±720 × 400 × 120 + meja stainless 780 × 600 × 850 | 1 | tipe dikonfirmasi |
-| 9 | Deep fryer gas top table ±600 × 600 × 300 + meja stainless 650 × 600 × 850 | 1 | tipe Crown dikonfirmasi |
-| 10 | Exhaust hood stainless ±2.740 × 950 + saluran + blower | 1 | kapasitas hisap dihitung ulang untuk ±100 kW lebih |
-| 11 | Manifold dan instalasi gas tekanan tinggi + rendah, regulator | 1 set | tabung di luar dapur |
-| 12 | Detektor gas, katup tutup darurat, APAR / pemadam saluran hood | 1 set | |
-| 13 | Chiller upright stainless 1 pintu ±600 × 700 × 1.900 | 1 | menggantikan kulkas rumah tangga |
-| 14 | Pass warmer / bain-marie | 1 | opsional |
-| 15 | Tong sampah | 1+ | satu di model; tambah sesuai kebutuhan |
-Dipakai ulang dari existing: meja counter kayu dan jendela lipat 4 daun, freezer box 300 L (posisi tetap), rak besi 5 susun (posisi tetap).
-Tidak dipakai lagi di jalur masak: kompor tanam, kompor Rinnai, kulkas 2 pintu, meja belakang 3,9 m dan meja Rinnai. Bisa dijual, dipindah, atau dijadikan cadangan.
+## 7. Daftar peralatan untuk Sales Order (referensi kode Odoo)
+Tanpa harga. Kecocokan: Sesuai = produk Odoo sama dengan yang dimodelkan; Mendekati = produk mirip, perlu konfirmasi; Custom = produk dasar dengan ukuran atau konfigurasi khusus.
+
+| No | Kode Odoo | Nama produk di Odoo | Qty | Kecocokan | Catatan |
+|---|---|---|---|---|---|
+| 1 | CRW-1040 | Kompor Kwali Range High Pressure Crown KT-01 | 2 | Sesuai | 43 × 52 × 60 cm; daya perlu dikonfirmasi |
+| 2 | TGR1106 | Paket regulator High pressure | 2 | Pelengkap | satu per KT-01 |
+| 3 | CRW-1030 | Kompor Gas 2 Tungku (STV-2) | 1 | Sesuai | + stand opsional STV-2 (308 × 689 × 587 mm) |
+| 4 | TGR1105 | Paket regulator Low pressure | 1 | Pelengkap | untuk STV-2; fryer menyesuaikan tipe |
+| 5 | GTR2195 | Gas Deep Fryer Table Top GETRA GF-73 | 1 | Mendekati | tipe belum final; alternatif GTR2194 GF-71, GTR2196 GF-101G, GTR2197 GF-102G |
+| 6 | GTR3012 | Working Table GETRA WK | 1 | Custom | meja dudukan fryer, ±600 × 600 × 850 |
+| 7 | SVN-022 | WASTAFEL DOUBLE SINK/BASIN 120 | 1 | Sesuai | 1200 × 600 × 800 + splash 110; alternatif CRW-1003 (1200 × 750 × 850) |
+| 8 | CRW-1002 | Grease Trap w/Strainer w/Cover Top (Fotec S/S 201) | 1 | Pelengkap | saluran buang sink |
+| 9 | CRW-1016 | Custom Table (Cabinet) 100x70x85 cm (Fotec S/S 201) | 1 | Custom | ubah ke ±800 × 600 × 850, 2 pintu |
+| 10 | GTR3017 | Double Adjusted Wall Shelves GETRA AWS-120 | 1 | Mendekati | open cabinet atas 1.200 mm; perlu custom bentuk kabinet |
+| 11 | GTR1017 | GETRA Double Adjusted Wall Shelves 1000x320x580 mm | 1 | Mendekati | open cabinet atas ±720 mm; perlu custom |
+| 12 | PTY1092 | Rak Piring 4 Tier | 1 | Mendekati | rak piring 2 tingkat menggantung; di Odoo tanpa foto |
+| 13 | ACL1050 | Meja Stainless | 1 | Custom | meja piring kotor, ubah ke 700 × 500 × 800 |
+| 14 | HKAHOOD | Exhaust Hood Custom | 1 | Custom | ±2.400 × 850 mm |
+| 15 | MUH1006 | Blower 24 inch, 2.2kw | 1 | Pelengkap | untuk hood |
+| 16 | PTY | Instalasi Kitchen Ducting 3 Meter (Exhaust Hood) | 1 | Pelengkap | panjang saluran disesuaikan |
+| 17 | GEA0221 | S/S Commercial Refrigerated Cabinet Upright Chiller GEA URC-550-2DX | 1 | Mendekati | dimensi tidak ada di Odoo |
+| 18 | SVN-064 | TONG SAMPAH 60 L | 2 | Sesuai | |
+| 19 | CRW-1019 | Instalasi Gas Pipa 5m | 1 | Pelengkap | jarak area gas ke jalur masak disesuaikan |
+| 20 | ACL1003 | Alat Pemadam Api (APAR) | 1 | Pelengkap | jumlah sesuai kebutuhan |
+| 21 | JTN-1005 | Food Holding Warmer Countertop (Patty & Bun) | 1 | Mendekati (opsional) | pass warmer; produk baru, stok belum ada |
+
+Tidak ada padanannya di Odoo (perlu item baru atau jasa): detektor gas, katup tutup darurat, sistem pemadam di saluran hood, manifold gas multi-tabung, open cabinet atas sebagai produk jadi.
+Barang existing yang dipakai ulang dan tidak masuk SO: meja counter kayu, jendela lipat 4 daun, freezer box 300 L (acuan gambar GEA0003), rak besi 5 susun.
+Tidak dipakai lagi di jalur masak: kompor tanam, kompor Rinnai, kulkas 2 pintu, meja belakang 3,9 m dan meja Rinnai.
 
 ## 8. Data yang masih dibutuhkan
 1. Menu terlaris saat 20 pesanan bersamaan, dan jumlah kru saat ramai.
 2. Bagian yang paling sering macet menurut PIC.
 3. Tekanan gas terukur (Pa) dan tipe regulator, selang, serta ukuran tabung.
-4. Tipe dan label kompor tanam dan Rinnai; spesifikasi resmi KS-01 (kW dan kg/jam).
+4. Daya KT-01 (kW atau BTU/jam) dan konfirmasi angka 50 kW; dimensi dan daya deep fryer; dimensi chiller upright.
 5. Arah buka pintu kanan dan pintu depan, ukuran pasti kulkas, freezer, hood, dan meja.
 
 ## 9. Sumber
@@ -132,3 +145,4 @@ Tidak dipakai lagi di jalur masak: kompor tanam, kompor Rinnai, kulkas 2 pintu, 
 - Rinnai RB-712N(S): https://www.tokopedia.com/smelek/kompor-gas-tanam-rinnai-rb-712n-s
 - Permenperin No. 30/2024 (regulator LPG): https://peraturan.go.id/files/permenperin-no-30-tahun-2024.pdf
 - Kwali Range KS-01 Crown Horeca: https://crownhoreca.com/product/kwali-range-ks01/
+- Data produk dan foto: Odoo (product.template, kode seperti tertera di bagian 7)
