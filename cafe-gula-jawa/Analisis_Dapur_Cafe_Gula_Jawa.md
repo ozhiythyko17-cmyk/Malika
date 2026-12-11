@@ -1,5 +1,5 @@
 # Analisis Dapur Cafe Gula Jawa, Sidoarjo
-Bahan presentasi (disimpan lengkap; versi slide akan dibuat saat diminta). Versi 7: referensi produk memakai data dan foto Odoo (KT-01, STV-2, dll.); daya kompor dikoreksi sesuai Odoo.
+Bahan presentasi (disimpan lengkap; versi slide akan dibuat saat diminta). Versi 8: referensi produk memakai data dan foto Odoo; daya kompor dikoreksi sesuai Odoo; STV-2 diputar 90°; fryer di atas kabinet.
 
 Dasar analisis: model 3D kondisi existing (v26), foto survey, dan data ukuran dari survey. Ini bukan hasil pengamatan operasional langsung. Tanda **[perkiraan]** berarti angkanya perkiraan saya, belum diukur atau diverifikasi.
 
@@ -75,7 +75,7 @@ Peralatan baru yang diusulkan (data dari Odoo, sumber utama):
 - Penguapan tabung 12 kg yang terus-menerus kira-kira 1–1,5 kg/jam **[patokan umum, belum diverifikasi]**. Untuk ≈ 2,6 kg/jam perlu minimal 2 tabung dalam manifold (atau suplai terpusat), dengan regulator sesuai tekanan masing-masing kompor.
 - Pengukuran yang disarankan: tekanan dinamis di ujung selang tiap kompor dengan semua tungku menyala, tekanan keluar regulator, panjang dan diameter selang, jumlah percabangan, ukuran tabung.
 
-## 6. Layout rekomendasi (file 3D: REKOMENDASI v7)
+## 6. Layout rekomendasi (file 3D: REKOMENDASI v8)
 Arahan dari pemilik proyek: perabot existing boleh diganti, termasuk kompor yang jelas menghambat. Freezer lama tidak dibuang dan freezer upright tidak dipakai. Posisi rak besi tetap. Dinding belakang dari exhaust sampai dinding kiri: kabinet bawah tertutup biasa yang menyambung dengan sink, open cabinet di atas, dan rak piring di atas sink di bawah kabinet. Kompor tidak banyak: 2 unit Crown KT-01, kompor stove 2 tungku Crown, dan deep fryer gas top table. Referensi produk memakai data dan foto dari Odoo.
 
 Di file 3D, tiap produk bisa diklik (atau diketuk di HP) untuk melihat foto produk dari Odoo, kode dan nama Odoo, qty, tingkat kecocokan, ukuran, fungsi, alasan penempatan, catatan, dan kebutuhan utilitas. Layout kondisi existing versi terakhir disimpan terpisah (EXISTING FINAL v26).
@@ -86,7 +86,7 @@ Prinsip: pisahkan zona sehingga alur berjalan dari kiri-depan (penerimaan) ke be
 |---|---|---|
 | Penerimaan dan gudang (depan kiri) | rak besi 5 susun existing (posisi tetap), chiller upright stainless rapat ke meja counter | rak 896 × 400 × 1.500; chiller ±600 × 700 × 1.900 (perkiraan) |
 | Cuci dan prep (dinding belakang sisi kiri dan dinding kiri) | meja cuci stainless 2 bak; kabinet bawah tertutup (2 pintu) menyambung sink dengan top menerus; open cabinet atas (bawah 1.550 mm); rak piring 2 tingkat di atas sink; meja piring kotor di bawah jendela kiri; satu tong sampah | meja cuci 1.200 × 600 × 850; kabinet bawah ±800 × 600 × 850; open cabinet atas 1.200 + ±720 × 300 × 650; rak piring ±1.040 × 260; meja piring kotor 700 × 500 × 800 |
-| Masak (belakang kanan) | 2 unit Crown KT-01 (43 × 52 × 60 cm), Crown STV-2 di atas stand (702 × 305 × 349 + stand 587), deep fryer top table di atas meja stainless; satu exhaust hood ±2.400 × 850 mm dengan saluran ke plafon; satu tong sampah di ujung | |
+| Masak (belakang kanan) | 2 unit Crown KT-01 (43 × 52 × 60 cm), Crown STV-2 di atas stand (702 × 305 × 349 + stand 587) yang diputar 90° (sisi panjang searah kedalaman, knob menghadap kanan), deep fryer top table di atas kabinet tertutup 600 × 600 × 850; satu exhaust hood ±2.000 × 850 mm dengan saluran ke plafon; satu tong sampah di ujung | |
 | Plating dan serah-terima (depan kanan) | meja counter existing (top kayu) dan jendela lipat, pass warmer opsional | 2.000 × 700 × 1.000 |
 | Penyimpanan beku | freezer box 300 L existing tetap di belakang meja counter, menempel dinding kanan | ±1.114 × 616 × 847 |
 
@@ -109,7 +109,7 @@ Tanpa harga. Kecocokan: Sesuai = produk Odoo sama dengan yang dimodelkan; Mendek
 | 3 | CRW-1030 | Kompor Gas 2 Tungku (STV-2) | 1 | Sesuai | + stand opsional STV-2 (308 × 689 × 587 mm) |
 | 4 | TGR1105 | Paket regulator Low pressure | 1 | Pelengkap | untuk STV-2; fryer menyesuaikan tipe |
 | 5 | GTR2195 | Gas Deep Fryer Table Top GETRA GF-73 | 1 | Mendekati | tipe belum final; alternatif GTR2194 GF-71, GTR2196 GF-101G, GTR2197 GF-102G |
-| 6 | GTR3012 | Working Table GETRA WK | 1 | Custom | meja dudukan fryer, ±600 × 600 × 850 |
+| 6 | CRW-1016 | Custom Table (Cabinet) 100x70x85 cm (Fotec S/S 201) | 1 | Custom | kabinet tertutup dudukan fryer, ubah ke ±600 × 600 × 850 (satu SKU dengan kabinet bawah sink; qty total CRW-1016 = 2) |
 | 7 | SVN-022 | WASTAFEL DOUBLE SINK/BASIN 120 | 1 | Sesuai | 1200 × 600 × 800 + splash 110; alternatif CRW-1003 (1200 × 750 × 850) |
 | 8 | CRW-1002 | Grease Trap w/Strainer w/Cover Top (Fotec S/S 201) | 1 | Pelengkap | saluran buang sink |
 | 9 | CRW-1016 | Custom Table (Cabinet) 100x70x85 cm (Fotec S/S 201) | 1 | Custom | ubah ke ±800 × 600 × 850, 2 pintu |
@@ -117,7 +117,7 @@ Tanpa harga. Kecocokan: Sesuai = produk Odoo sama dengan yang dimodelkan; Mendek
 | 11 | GTR1017 | GETRA Double Adjusted Wall Shelves 1000x320x580 mm | 1 | Mendekati | open cabinet atas ±720 mm; perlu custom |
 | 12 | PTY1092 | Rak Piring 4 Tier | 1 | Mendekati | rak piring 2 tingkat menggantung; di Odoo tanpa foto |
 | 13 | ACL1050 | Meja Stainless | 1 | Custom | meja piring kotor, ubah ke 700 × 500 × 800 |
-| 14 | HKAHOOD | Exhaust Hood Custom | 1 | Custom | ±2.400 × 850 mm |
+| 14 | HKAHOOD | Exhaust Hood Custom | 1 | Custom | ±2.000 × 850 mm |
 | 15 | MUH1006 | Blower 24 inch, 2.2kw | 1 | Pelengkap | untuk hood |
 | 16 | PTY | Instalasi Kitchen Ducting 3 Meter (Exhaust Hood) | 1 | Pelengkap | panjang saluran disesuaikan |
 | 17 | GEA0221 | S/S Commercial Refrigerated Cabinet Upright Chiller GEA URC-550-2DX | 1 | Mendekati | dimensi tidak ada di Odoo |
