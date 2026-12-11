@@ -1,8 +1,8 @@
 # Bahan penawaran: Cafe Gulo Jowo (Ibu Hasta), draft S00482
 
-Untuk sesi admin/penawaran. Berasal dari layout 3D rekomendasi **v25** (file `Layout_3D_Dapur_Cafe_Gula_Jawa_REKOMENDASI_v25.html` dan zip Netlify di folder induk) dan dokumen `Analisis_Dapur_Cafe_Gula_Jawa.md` bagian 7. Dokumen ini tanpa harga; harga dan HPP diisi admin.
+Untuk sesi admin/penawaran. Berasal dari layout 3D rekomendasi **v26** (file `Layout_3D_Dapur_Cafe_Gula_Jawa_REKOMENDASI_v26.html` dan zip Netlify di folder induk) dan dokumen `Analisis_Dapur_Cafe_Gula_Jawa.md` bagian 7. Dokumen ini tanpa harga; harga dan HPP diisi admin.
 
-Catatan: layout masih bisa direvisi pemilik proyek. Qty dan ukuran di bawah mengikuti v25.
+Catatan: layout masih bisa direvisi pemilik proyek. Qty dan ukuran di bawah mengikuti v26.
 
 ## A. Daftar item (kode Odoo, qty)
 
@@ -13,10 +13,10 @@ Catatan: layout masih bisa direvisi pemilik proyek. Qty dan ukuran di bawah meng
 | 3 | CRW-1030 | Kompor Gas 2 Tungku (STV-2) | 1 | Sesuai | + stand opsional STV-2 (308 × 689 × 587 mm) |
 | 4 | TGR1105 | Paket regulator Low pressure | 1 | Pelengkap | untuk STV-2; fryer menyesuaikan tipe |
 | 5 | GTR2195 | Gas Deep Fryer Table Top GETRA GF-73 | 1 | Mendekati | tipe belum final; alternatif GTR2194 GF-71, GTR2196 GF-101G, GTR2197 GF-102G |
-| 6 | (CRW-1016) | kabinet bawah di item 9 sekaligus menjadi dudukan fryer | — | — | tidak perlu SKU tambahan |
+| 6 | (HKA1024) | meja khusus di item 18 menjadi dudukan fryer dan noodle cooker | — | — | tidak perlu SKU tambahan |
 | 7 | SVN-022 | WASTAFEL DOUBLE SINK/BASIN 120 | 1 | Sesuai | 1200 × 600 × 800 + splash 110; alternatif CRW-1003 (1200 × 750 × 850) |
 | 8 | CRW-1002 | Grease Trap w/Strainer w/Cover Top (Fotec S/S 201) | 1 | Pelengkap | saluran buang sink |
-| 9 | CRW-1016 | Custom Table (Cabinet) 100x70x85 cm (Fotec S/S 201) | 1 | Custom | ubah ke ±1.400 × 600 × 850, 3 pintu; menyambung sink, atasnya deep fryer |
+| 9 | CRW-1016 | Custom Table (Cabinet) 100x70x85 cm (Fotec S/S 201) | 1 | Custom | ubah ke ±1.400 × 600 × 850, 3 pintu; menyambung sink, atasnya meja kerja prep |
 | 10 | GTR3017 | Double Adjusted Wall Shelves GETRA AWS-120 | 1 | Mendekati | open cabinet atas 1.200 mm di atas sink; perlu custom bentuk kabinet |
 | 11 | GTR1017 | GETRA Double Adjusted Wall Shelves 1000x320x580 mm | 1 | Mendekati | open cabinet atas di atas meja prep ±700 mm; perlu custom |
 | 12 | PTY1092 | Rak Piring 4 Tier | 1 | Mendekati | rak piring 2 tingkat menggantung; di Odoo tanpa foto |
@@ -26,7 +26,7 @@ Catatan: layout masih bisa direvisi pemilik proyek. Qty dan ukuran di bawah meng
 | 16 | PTY | Instalasi Kitchen Ducting 3 Meter (Exhaust Hood) | 1 paket (2 riser + jalur utama + end ducting penutup fan 500 mm) | Pelengkap | BJLS kotak, 1 lubang dinding kanan; panjang disesuaikan |
 | 17 | GEA0221 | S/S Commercial Refrigerated Cabinet Upright Chiller GEA URC-550-2DX | 1 | Mendekati | dimensi tidak ada di Odoo |
 | 18B | GTR3017 / GTR1017 | Wall shelves stainless (acuan open cabinet atas dinding kanan) | 1 | Custom | ±1.020 × 300 × 650; sama jenisnya dengan open cabinet atas sink |
-| 18 | CRW-1016 | Custom Table (Cabinet) 100x70x85 cm (Fotec S/S 201) | 1 (total CRW-1016 = 2 bersama item 9) | Custom | kabinet sliding door melintang, ubah ke ±1.945 × 600 × 850, 5 pintu geser; dudukan noodle cooker; foto Odoo tersedia |
+| 18 | HKA1024 | Custom Working Table 200x70x80 cm | 1 | Custom | meja khusus deep fryer dan noodle cooker, ubah ke ±1.250 × 600 × 850 dengan rak bawah; alternatif GTR3012; tanpa foto di Odoo (render tersedia) |
 | 18A | PTY1191 | NOODLE BOILER 4 HOLE | 1 | Mendekati | gas noodle cooker top table 4 basket; tanpa foto dan dimensi di Odoo; alternatif top table 6 basket: GTR2144, GTR1003 |
 | 19 | CRW-1019 | Instalasi Gas Pipa 5m | 1 | Pelengkap | jarak area gas ke jalur masak disesuaikan |
 | 20 | ACL1003 | Alat Pemadam Api (APAR) | 1 | Pelengkap | jumlah sesuai kebutuhan |
@@ -39,12 +39,12 @@ Tidak dipakai lagi di jalur masak: kompor tanam, kompor Rinnai, kulkas 2 pintu, 
 
 ## B. Barang custom atau belum ada di Odoo (ukuran dan spesifikasi)
 
-Sesuai koreksi user: render hanya untuk barang custom yang tidak punya foto produk di Odoo, yaitu hood + ducting + fan (`render-custom/hood.png`) dan gas noodle cooker 4 basket (`render-custom/noodle.png`). Barang yang sudah punya foto produk di Odoo (CRW-1016, GTR3017, GTR1017, GTR2195) memakai foto produk Odoo itu, tanpa render. Render adalah model 3D, bukan foto produk. Ukuran adalah ukuran di model; semua bahan stainless kecuali dinyatakan lain.
+Sesuai koreksi user: render hanya untuk barang custom yang tidak punya foto produk di Odoo, yaitu hood + ducting + fan (`render-custom/hood.png`), gas noodle cooker 4 basket (`render-custom/noodle.png`), dan meja khusus fryer dan noodle cooker (`render-custom/tbl_right.png`). Barang yang sudah punya foto produk di Odoo (CRW-1016, GTR3017, GTR1017, GTR2195) memakai foto produk Odoo itu, tanpa render. Render adalah model 3D, bukan foto produk. Ukuran adalah ukuran di model; semua bahan stainless kecuali dinyatakan lain.
 
 | Barang | Qty | Ukuran (P × L × T) | Spesifikasi | Acuan Odoo | Render |
 |---|---|---|---|---|---|
-| Kabinet bawah tertutup menyambung sink | 1 | ±1.400 × 600 × 850 mm | stainless, 3 pintu engsel/geser, top menerus dengan sink, 4 kaki; di atasnya berdiri deep fryer | CRW-1016 (ukuran Odoo 100 × 70 × 85, pintu geser; foto Odoo ada) | (pakai foto produk Odoo) |
-| Kabinet sliding door melintang (dinding kanan) | 1 | ±1.945 × 600 × 850 mm | stainless, 5 pintu geser 2 jalur dengan handle, 3 kaki tengah; di atasnya berdiri gas noodle cooker | CRW-1016 (total CRW-1016 = 2 unit bersama kabinet bawah) | (pakai foto produk Odoo) |
+| Kabinet bawah tertutup menyambung sink | 1 | ±1.400 × 600 × 850 mm | stainless, 3 pintu engsel/geser, top menerus dengan sink, 4 kaki; ujung kanan atasnya meja kerja prep | CRW-1016 (ukuran Odoo 100 × 70 × 85, pintu geser; foto Odoo ada) | (pakai foto produk Odoo) |
+| Meja stainless khusus deep fryer dan noodle cooker (dinding kanan) | 1 | ±1.250 × 600 × 850 mm | stainless, rak bawah terbuka, 4 kaki + kaki tengah; fryer di pojok belakang, noodle cooker di depannya | HKA1024 Custom Working Table 200x70x80 (tanpa foto di Odoo); alternatif GTR3012 | tbl_right.png |
 | Open cabinet atas di atas sink | 1 | ±1.200 × 300 × 650 mm | stainless, tanpa pintu, 1 rak, bawah 1.550 mm dari lantai | GTR3017 (rak dinding 2 tingkat; bentuk kabinet perlu custom) | (pakai foto produk Odoo) |
 | Open cabinet atas di atas meja prep | 1 | ±700 × 300 × 650 mm | stainless, tanpa pintu, 1 rak, bawah 1.550 mm | GTR1017 (1.000 × 320 × 580; dipotong atau custom) | (pakai foto produk Odoo) |
 | Open cabinet atas di dinding kanan | 1 | ±1.020 × 300 × 650 mm | stainless, tanpa pintu, 1 rak, bawah 1.550 mm | GTR3017/GTR1017 | (pakai foto produk Odoo) |
