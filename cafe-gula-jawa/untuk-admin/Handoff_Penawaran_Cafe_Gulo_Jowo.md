@@ -39,18 +39,18 @@ Tidak dipakai lagi di jalur masak: kompor tanam, kompor Rinnai, kulkas 2 pintu, 
 
 ## B. Barang custom atau belum ada di Odoo (ukuran dan spesifikasi)
 
-Foto render tiap barang ada di folder `render-custom/` (nama file sama dengan kolom Render). Render adalah model 3D, bukan foto produk. Ukuran adalah ukuran di model; semua bahan stainless kecuali dinyatakan lain.
+Sesuai koreksi user: render hanya untuk barang custom yang tidak punya foto produk di Odoo, yaitu hood + ducting + fan (`render-custom/hood.png`) dan gas noodle cooker 4 basket (`render-custom/noodle.png`). Barang yang sudah punya foto produk di Odoo (CRW-1016, GTR3017, GTR1017, GTR2195) memakai foto produk Odoo itu, tanpa render. Render adalah model 3D, bukan foto produk. Ukuran adalah ukuran di model; semua bahan stainless kecuali dinyatakan lain.
 
 | Barang | Qty | Ukuran (P × L × T) | Spesifikasi | Acuan Odoo | Render |
 |---|---|---|---|---|---|
-| Kabinet bawah tertutup menyambung sink | 1 | ±1.400 × 600 × 850 mm | stainless, 3 pintu engsel/geser, top menerus dengan sink, 4 kaki; di atasnya berdiri deep fryer | CRW-1016 (ukuran Odoo 100 × 70 × 85, pintu geser; foto Odoo ada) | cab_base.png |
-| Kabinet sliding door melintang (dinding kanan) | 1 | ±1.945 × 600 × 850 mm | stainless, 5 pintu geser 2 jalur dengan handle, 3 kaki tengah; di atasnya berdiri gas noodle cooker | CRW-1016 (total CRW-1016 = 2 unit bersama kabinet bawah) | tbl_right.png |
-| Open cabinet atas di atas sink | 1 | ±1.200 × 300 × 650 mm | stainless, tanpa pintu, 1 rak, bawah 1.550 mm dari lantai | GTR3017 (rak dinding 2 tingkat; bentuk kabinet perlu custom) | cab_up1.png |
-| Open cabinet atas di atas meja prep | 1 | ±700 × 300 × 650 mm | stainless, tanpa pintu, 1 rak, bawah 1.550 mm | GTR1017 (1.000 × 320 × 580; dipotong atau custom) | cab_up2.png |
-| Open cabinet atas di dinding kanan | 1 | ±1.020 × 300 × 650 mm | stainless, tanpa pintu, 1 rak, bawah 1.550 mm | GTR3017/GTR1017 | cab_up3.png |
+| Kabinet bawah tertutup menyambung sink | 1 | ±1.400 × 600 × 850 mm | stainless, 3 pintu engsel/geser, top menerus dengan sink, 4 kaki; di atasnya berdiri deep fryer | CRW-1016 (ukuran Odoo 100 × 70 × 85, pintu geser; foto Odoo ada) | (pakai foto produk Odoo) |
+| Kabinet sliding door melintang (dinding kanan) | 1 | ±1.945 × 600 × 850 mm | stainless, 5 pintu geser 2 jalur dengan handle, 3 kaki tengah; di atasnya berdiri gas noodle cooker | CRW-1016 (total CRW-1016 = 2 unit bersama kabinet bawah) | (pakai foto produk Odoo) |
+| Open cabinet atas di atas sink | 1 | ±1.200 × 300 × 650 mm | stainless, tanpa pintu, 1 rak, bawah 1.550 mm dari lantai | GTR3017 (rak dinding 2 tingkat; bentuk kabinet perlu custom) | (pakai foto produk Odoo) |
+| Open cabinet atas di atas meja prep | 1 | ±700 × 300 × 650 mm | stainless, tanpa pintu, 1 rak, bawah 1.550 mm | GTR1017 (1.000 × 320 × 580; dipotong atau custom) | (pakai foto produk Odoo) |
+| Open cabinet atas di dinding kanan | 1 | ±1.020 × 300 × 650 mm | stainless, tanpa pintu, 1 rak, bawah 1.550 mm | GTR3017/GTR1017 | (pakai foto produk Odoo) |
 | Exhaust hood + ducting BJLS kotak + axial fan | 1 paket | hood ±2.820 × 850 × 550 mm, bawah 1.750 mm; 3 riser 350 × 350; jalur utama 500 × 300; fan 16 inci Ø406; end ducting bulat Ø406 × 500 mm di luar | hood stainless profil miring depan dengan filter baffle; ducting plat baja lapis seng (BJLS) berflens; 1 lubang dinding kanan; axial fan 16 inci | HKAHOOD (hood), PTY (ducting), MUH1006 (acuan blower; fan 16 inci SKU belum ditentukan) | hood.png |
 | Gas noodle cooker top table 4 basket | 1 | ±600 × 550 × 400 mm | stainless, 4 basket, gas tekanan rendah (2.800 Pa), kran pengisi air | PTY1191 (tanpa foto/dimensi); alternatif GTR2144, GTR1003 (6 basket) | noodle.png |
-| Deep fryer gas top table | 1 | ±550 × 520 × 400 mm (perkiraan) | 2 tangki, tipe GETRA GF-73 | GTR2195 (foto Odoo ada; alternatif GTR2194, GTR2196, GTR2197) | fryer.png |
+| Deep fryer gas top table | 1 | ±550 × 520 × 400 mm (perkiraan) | 2 tangki, tipe GETRA GF-73 | GTR2195 (foto Odoo ada; alternatif GTR2194, GTR2196, GTR2197) | (pakai foto produk Odoo) |
 
 Yang bukan custom (produk Odoo apa adanya): 2 × Crown KT-01 (CRW-1040), STV-2 (CRW-1030), wastafel SVN-022, grease trap CRW-1002, rak piring PTY1092, chiller GEA0221, regulator TGR1105 / TGR1106, pipa gas CRW-1019, APAR ACL1003.
 
