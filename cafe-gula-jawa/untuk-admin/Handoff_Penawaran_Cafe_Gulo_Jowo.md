@@ -1,8 +1,8 @@
 # Bahan penawaran: Cafe Gulo Jowo (Ibu Hasta), draft S00482
 
-Untuk sesi admin/penawaran. Berasal dari layout 3D rekomendasi **v27** (file `Layout_3D_Dapur_Cafe_Gula_Jawa_REKOMENDASI_v27.html` dan zip Netlify di folder induk) dan dokumen `Analisis_Dapur_Cafe_Gula_Jawa.md` bagian 7. Dokumen ini tanpa harga; harga dan HPP diisi admin.
+Untuk sesi admin/penawaran. Berasal dari layout 3D rekomendasi **v28** (file `Layout_3D_Dapur_Cafe_Gula_Jawa_REKOMENDASI_v28.html` dan zip Netlify di folder induk) dan dokumen `Analisis_Dapur_Cafe_Gula_Jawa.md` bagian 7. Dokumen ini tanpa harga; harga dan HPP diisi admin.
 
-Catatan: layout masih bisa direvisi pemilik proyek. Qty dan ukuran di bawah mengikuti v27.
+Catatan: layout masih bisa direvisi pemilik proyek. Qty dan ukuran di bawah mengikuti v28.
 
 ## A. Daftar item (kode Odoo, qty)
 
@@ -16,12 +16,12 @@ Catatan: layout masih bisa direvisi pemilik proyek. Qty dan ukuran di bawah meng
 | 6 | (HKA1024) | meja khusus di item 18 menjadi dudukan fryer dan noodle cooker | — | — | tidak perlu SKU tambahan |
 | 7 | SVN-022 | WASTAFEL DOUBLE SINK/BASIN 120 | 1 | Sesuai | 1200 × 600 × 800 + splash 110; alternatif CRW-1003 (1200 × 750 × 850) |
 | 8 | CRW-1002 | Grease Trap w/Strainer w/Cover Top (Fotec S/S 201) | 1 | Pelengkap | saluran buang sink |
-| 9 | CRW-1016 | Custom Table (Cabinet) 100x70x85 cm (Fotec S/S 201) | 1 | Custom | ubah ke ±1.630 × 600 × 850, 4 pintu; menyambung sink sampai hotline |
+| 9 | CRW-1016 | Custom Table (Cabinet) 100x70x85 cm (Fotec S/S 201) | 1 | Custom | ubah ke ±920 × 600 × 850, 3 pintu; menyambung sink sampai meja fryer dan noodle cooker |
 | 10 | GTR3017 | Double Adjusted Wall Shelves GETRA AWS-120 | 1 | Mendekati | open cabinet atas 1.200 mm di atas sink; perlu custom bentuk kabinet |
 | 11 | GTR1017 | GETRA Double Adjusted Wall Shelves 1000x320x580 mm | 1 | Mendekati | open cabinet atas di atas meja prep ±700 mm; perlu custom |
 | 12 | PTY1092 | Rak Piring 4 Tier | 1 | Mendekati | rak piring 2 tingkat menggantung; di Odoo tanpa foto |
 | 13 | — | (meja piring kotor dibuang dari layout) | — | — | |
-| 14 | HKAHOOD | Exhaust Hood Custom | 1 | Custom | ±2.030 × 850 mm, tinggi belakang 500 mm dan depan 250 mm, bawah miring dari belakang ke depan, atas lurus, tepi depan bawah 1.800 mm dari lantai |
+| 14 | HKAHOOD | Exhaust Hood Custom | 1 | Custom | ±2.680 × 850 mm, tinggi belakang 500 mm dan depan 250 mm, bawah miring dari belakang ke depan, atas lurus, tepi depan bawah 1.800 mm dari lantai |
 | 15 | ADC006 | Wall Exhaust Fan 16 Inch | 1 | Sesuai (16 inci) | fan exhaust 16 inci (Ø406 mm) di lubang dinding kanan; debit dan daya konfirmasi vendor; alternatif MHM1014 Fan 16 inch (low noise), tanpa foto |
 | 16 | PTY | Instalasi Kitchen Ducting 3 Meter (Exhaust Hood) | 1 paket (2 riser + jalur utama + end ducting penutup fan 500 mm) | Pelengkap | BJLS kotak, 1 lubang dinding kanan; panjang disesuaikan |
 | 17 | GEA0221 | S/S Commercial Refrigerated Cabinet Upright Chiller GEA URC-550-2DX | 1 | Mendekati | dimensi tidak ada di Odoo |
@@ -43,12 +43,12 @@ Sesuai koreksi user: render hanya untuk barang custom yang tidak punya foto prod
 
 | Barang | Qty | Ukuran (P × L × T) | Spesifikasi | Acuan Odoo | Render |
 |---|---|---|---|---|---|
-| Kabinet bawah tertutup menyambung sink | 1 | ±1.630 × 600 × 850 mm | stainless, 4 pintu engsel/geser, top menerus dengan sink, 4 kaki; ujung kanan atasnya meja kerja prep | CRW-1016 (ukuran Odoo 100 × 70 × 85, pintu geser; foto Odoo ada) | (pakai foto produk Odoo) |
-| Meja stainless khusus deep fryer dan noodle cooker (dinding kanan) | 1 | ±1.250 × 600 × 500 mm | stainless, rak bawah terbuka, 4 kaki + kaki tengah; fryer di pojok belakang, noodle cooker di depannya | HKA1024 Custom Working Table 200x70x80 (tanpa foto di Odoo); alternatif GTR3012 | tbl_right.png |
+| Kabinet bawah tertutup menyambung sink | 1 | ±920 × 600 × 850 mm | stainless, 3 pintu engsel/geser, top menerus dengan sink, 4 kaki; ujung kanan atasnya meja kerja prep | CRW-1016 (ukuran Odoo 100 × 70 × 85, pintu geser; foto Odoo ada) | (pakai foto produk Odoo) |
+| Meja stainless khusus deep fryer dan noodle cooker (dinding belakang) | 1 | ±1.250 × 600 × 500 mm | stainless, rak bawah terbuka, 4 kaki + kaki tengah; noodle cooker di kiri dan deep fryer di kanan, berjajar di dinding belakang | HKA1024 Custom Working Table 200x70x80 (tanpa foto di Odoo); alternatif GTR3012 | tbl_right.png |
 | Open cabinet atas di atas sink | 1 | ±1.200 × 300 × 650 mm | stainless, tanpa pintu, 1 rak, bawah 1.550 mm dari lantai | GTR3017 (rak dinding 2 tingkat; bentuk kabinet perlu custom) | (pakai foto produk Odoo) |
 | Open cabinet atas di atas meja prep | 1 | ±700 × 300 × 650 mm | stainless, tanpa pintu, 1 rak, bawah 1.550 mm | GTR1017 (1.000 × 320 × 580; dipotong atau custom) | (pakai foto produk Odoo) |
 | Open cabinet atas di dinding kanan | 1 | ±1.020 × 300 × 650 mm | stainless, tanpa pintu, 1 rak, bawah 1.550 mm | GTR3017/GTR1017 | (pakai foto produk Odoo) |
-| Exhaust hood + ducting BJLS kotak + axial fan | 1 paket | hood ±2.030 × 850 mm, tinggi belakang 500 / depan 250 mm (bawah miring dari belakang ke depan, atas lurus, tepi depan bawah 1.800 mm dari lantai); 2 riser 350 × 350; jalur utama 350 × 350; fan 16 inci Ø406; end ducting persegi penutup fan 500 × 460 mm, panjang 500 mm (sisi atas 500, sisi bawah 350, ujung miring) | hood stainless profil miring depan dengan filter baffle; ducting plat baja lapis seng (BJLS) berflens; 1 lubang dinding kanan; axial fan 16 inci | HKAHOOD (hood), PTY (ducting), ADC006 (Wall Exhaust Fan 16 Inch; alternatif MHM1014) | hood.png |
+| Exhaust hood + ducting BJLS kotak + axial fan | 1 paket | hood ±2.680 × 850 mm, tinggi belakang 500 / depan 250 mm (bawah miring dari belakang ke depan, atas lurus, tepi depan bawah 1.800 mm dari lantai); 2 riser 350 × 350; jalur utama 350 × 350; fan 16 inci Ø406; end ducting persegi penutup fan 500 × 460 mm, panjang 500 mm (sisi atas 500, sisi bawah 350, ujung miring) | hood stainless profil miring depan dengan filter baffle; ducting plat baja lapis seng (BJLS) berflens; 1 lubang dinding kanan; axial fan 16 inci | HKAHOOD (hood), PTY (ducting), ADC006 (Wall Exhaust Fan 16 Inch; alternatif MHM1014) | hood.png |
 | Gas noodle cooker top table 4 basket | 1 | ±600 × 550 × 400 mm | stainless, 4 basket, gas tekanan rendah (2.800 Pa), kran pengisi air | PTY1191 (tanpa foto/dimensi); alternatif GTR2144, GTR1003 (6 basket) | noodle.png |
 | Deep fryer gas top table | 1 | ±550 × 520 × 400 mm (perkiraan) | 2 tangki, tipe GETRA GF-73 | GTR2195 (foto Odoo ada; alternatif GTR2194, GTR2196, GTR2197) | (pakai foto produk Odoo) |
 
