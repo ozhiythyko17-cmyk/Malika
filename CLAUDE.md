@@ -7,7 +7,7 @@ Aturan ini dari pemilik proyek. Terapkan setiap kali membuat layout, jangan menu
 - Susunan: 3 riser 35 × 35 cm dari hood naik ke 1 jalur utama, jalur utama menembus dinding lewat 1 lubang (bukan 3 lubang), di luar dinding ada axial fan, lalu end ducting 0,5 m sesudah fan.
 - Bingkai penutup celah di sisi dalam dinding dan pelat dudukan di sisi luar.
 - Ukuran jalur utama standar 50 × 50 cm; sesuaikan bila plafon rendah atau ada balok. Ukuran fan menyesuaikan kebutuhan (Bu Rini 20 inci).
-- Bentuk hood: ikuti hood Bu Rini, kecuali pemilik minta profil lain. Untuk Cafe Gulo Jowo (Ibu Hasta): hood tinggi belakang 50 cm dan depan 25 cm, bawah miring dari belakang ke depan, atas lurus; fan 16 inci; lebar jalur utama 70 cm; riser digeser sejauh mungkin ke kiri (balok plafon di x = 0).
+- Bentuk hood: ikuti hood Bu Rini, kecuali pemilik minta profil lain. Untuk Cafe Gulo Jowo (Ibu Hasta): hood tinggi belakang 50 cm dan depan 25 cm, bawah miring dari belakang ke depan, atas lurus; fan 16 inci; seluruh ducting (riser dan jalur utama) 35 × 35 cm; riser digeser sejauh mungkin ke kiri (balok plafon di x = 0).
 - Ucapan "ducting" berarti seluruh rangkaian itu, bukan pipa bulat di dinding.
 
 ## Aturan umum
