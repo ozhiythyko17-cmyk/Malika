@@ -1,8 +1,8 @@
 # Bahan penawaran: Cafe Gulo Jowo (Ibu Hasta), draft S00482
 
-Untuk sesi admin/penawaran. Berasal dari layout 3D rekomendasi **v29** (file `Layout_3D_Dapur_Cafe_Gula_Jawa_REKOMENDASI_v29.html` dan zip Netlify di folder induk) dan dokumen `Analisis_Dapur_Cafe_Gula_Jawa.md` bagian 7. Dokumen ini tanpa harga; harga dan HPP diisi admin.
+Untuk sesi admin/penawaran. Berasal dari layout 3D rekomendasi **v30** (file `Layout_3D_Dapur_Cafe_Gula_Jawa_REKOMENDASI_v30.html` dan zip Netlify di folder induk) dan dokumen `Analisis_Dapur_Cafe_Gula_Jawa.md` bagian 7. Dokumen ini tanpa harga; harga dan HPP diisi admin.
 
-Catatan: layout masih bisa direvisi pemilik proyek. Qty dan ukuran di bawah mengikuti v29.
+Catatan: layout masih bisa direvisi pemilik proyek. Qty dan ukuran di bawah mengikuti v30.
 
 ## A. Daftar item (kode Odoo, qty)
 
@@ -45,7 +45,7 @@ Sesuai koreksi user: render hanya untuk barang custom yang tidak punya foto prod
 | Barang | Qty | Ukuran (P × L × T) | Spesifikasi | Acuan Odoo | Render |
 |---|---|---|---|---|---|
 | Kabinet bawah tertutup menyambung sink | 1 | ±920 × 600 × 850 mm | stainless, 2 pintu sliding, top menerus dengan sink, 4 kaki; ujung kanan atasnya meja kerja prep | CRW-1016 (ukuran Odoo 100 × 70 × 85, pintu geser; foto Odoo ada) | (pakai foto produk Odoo) |
-| Kabinet counter (pengganti meja counter kayu) | 1 | ±2.000 × 700 × 1.000 mm | stainless, 4 pintu sliding 2 jalur di sisi dapur, top stainless, 4 kaki | CRW-1016 (total CRW-1016 = 2 bersama kabinet sink; foto Odoo ada) | (pakai foto produk Odoo) |
+| Kabinet counter (pengganti meja counter kayu) | 1 | ±2.000 × 700 × 1.000 mm | stainless, 4 pintu sliding 2 jalur di sisi dapur, top stainless, 4 kaki; isi dibagi 2 dengan sekat tengah: kanan 3 susun (2 shelf tetap), kiri 2 susun (1 shelf bisa dilepas, pasak); tambahan sekat dan shelf dari CRW-1016 standar | CRW-1016 (total CRW-1016 = 2 bersama kabinet sink; foto Odoo ada) | (pakai foto produk Odoo) |
 | Meja stainless khusus deep fryer dan noodle cooker (dinding belakang) | 1 | ±1.250 × 600 × 500 mm | stainless, rak bawah terbuka, 4 kaki + kaki tengah; noodle cooker di kiri dan deep fryer di kanan, berjajar di dinding belakang | HKA1024 Custom Working Table 200x70x80 (tanpa foto di Odoo); alternatif GTR3012 | tbl_right.png |
 | Open cabinet atas di atas sink | 1 | ±1.200 × 300 × 650 mm | stainless, tanpa pintu, 1 rak, bawah 1.550 mm dari lantai | GTR3017 (rak dinding 2 tingkat; bentuk kabinet perlu custom) | (pakai foto produk Odoo) |
 | Open cabinet atas di atas meja prep | 1 | ±700 × 300 × 650 mm | stainless, tanpa pintu, 1 rak, bawah 1.550 mm | GTR1017 (1.000 × 320 × 580; dipotong atau custom) | (pakai foto produk Odoo) |
