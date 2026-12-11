@@ -11,6 +11,8 @@ Aturan ini dari pemilik proyek. Terapkan setiap kali membuat layout, jangan menu
 - Bentuk hood: ikuti hood Bu Rini, kecuali pemilik minta profil lain. Untuk Cafe Gulo Jowo (Ibu Hasta): hood tinggi belakang 50 cm dan depan 25 cm, bawah miring dari belakang ke depan, atas lurus; fan 16 inci dengan end ducting persegi 50 × 46 cm (atas 50, bawah 35); seluruh ducting (riser dan jalur utama) 35 × 35 cm; 2 riser (bukan 3, jangan dempet-dempetan) digeser sejauh mungkin ke kiri (balok plafon di x = 0); fan exhaust SELALU 16 inci (ADC006 di Odoo), jangan tulis blower 24 inci. Untuk Ibu Hasta: tepi depan bawah hood 180 cm dari lantai; sisi atas ducting ±15 cm dari plafon; meja khusus deep fryer dan noodle cooker tinggi 50 cm; hotline merapat ke dinding kanan; deep fryer dan noodle cooker berjajar di dinding belakang di atas meja khusus (noodle cooker di kiri dekat sink, fryer di kanan dekat wok), bukan di dinding kanan; kabinet sink sampai meja itu.
 - Ucapan "ducting" berarti seluruh rangkaian itu, bukan pipa bulat di dinding.
 
+- Semua alat hotline (wok, kompor, deep fryer, noodle cooker) harus seluruhnya berada di bawah hood, dihitung dari ukuran hood (panjang dan kedalaman) terhadap tepi depan dan samping tiap alat. Periksa angkanya sebelum mengirim layout.
+
 ## Aturan umum
 - Odoo hanya dibaca, jangan menulis ke Odoo. Jangan kirim apa pun ke luar tanpa perintah.
 - Dokumen internal berisi harga atau margin tidak boleh masuk layout atau materi untuk pelanggan.
