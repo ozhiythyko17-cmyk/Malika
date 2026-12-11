@@ -1,5 +1,5 @@
 # Analisis Dapur Cafe Gula Jawa, Sidoarjo
-Bahan presentasi (disimpan lengkap; versi slide akan dibuat saat diminta). Versi 11: referensi produk memakai data dan foto Odoo; daya kompor dikoreksi sesuai Odoo; STV-2 diputar 90°; fryer di atas kabinet bawah sink; rak besi dan meja piring kotor dibuang; freezer box dipindah ke bekas posisi rak; kabinet bawah sink diperpanjang ke kanan (1,4 m) dan jalur masak bergeser ke kanan.
+Bahan presentasi (disimpan lengkap; versi slide akan dibuat saat diminta). Versi 12: referensi produk memakai data dan foto Odoo; daya kompor dikoreksi sesuai Odoo; STV-2 diputar 90°; fryer di atas kabinet bawah sink; rak besi dan meja piring kotor dibuang; freezer box dipindah ke bekas posisi rak; kabinet bawah sink diperpanjang ke kanan (1,4 m) dan jalur masak bergeser ke kanan; tong sampah kanan dihapus; meja stainless melintang dari dinding belakang ke meja counter.
 
 Dasar analisis: model 3D kondisi existing (v26), foto survey, dan data ukuran dari survey. Ini bukan hasil pengamatan operasional langsung. Tanda **[perkiraan]** berarti angkanya perkiraan saya, belum diukur atau diverifikasi.
 
@@ -75,7 +75,7 @@ Peralatan baru yang diusulkan (data dari Odoo, sumber utama):
 - Penguapan tabung 12 kg yang terus-menerus kira-kira 1–1,5 kg/jam **[patokan umum, belum diverifikasi]**. Untuk ≈ 2,6 kg/jam perlu minimal 2 tabung dalam manifold (atau suplai terpusat), dengan regulator sesuai tekanan masing-masing kompor.
 - Pengukuran yang disarankan: tekanan dinamis di ujung selang tiap kompor dengan semua tungku menyala, tekanan keluar regulator, panjang dan diameter selang, jumlah percabangan, ukuran tabung.
 
-## 6. Layout rekomendasi (file 3D: REKOMENDASI v11)
+## 6. Layout rekomendasi (file 3D: REKOMENDASI v12)
 Arahan dari pemilik proyek: perabot existing boleh diganti, termasuk kompor yang jelas menghambat. Freezer lama tidak dibuang dan freezer upright tidak dipakai. Rak besi dan meja piring kotor dibuang; freezer box dipindah ke bekas posisi rak besi. Dinding belakang dari exhaust sampai dinding kiri: kabinet bawah tertutup biasa yang menyambung dengan sink, open cabinet di atas, dan rak piring di atas sink di bawah kabinet. Kompor tidak banyak: 2 unit Crown KT-01, kompor stove 2 tungku Crown, dan deep fryer gas top table. Referensi produk memakai data dan foto dari Odoo.
 
 Di file 3D, tiap produk bisa diklik (atau diketuk di HP) untuk melihat foto produk dari Odoo, kode dan nama Odoo, qty, tingkat kecocokan, ukuran, fungsi, alasan penempatan, catatan, dan kebutuhan utilitas. Layout kondisi existing versi terakhir disimpan terpisah (EXISTING FINAL v26).
@@ -86,13 +86,13 @@ Prinsip: pisahkan zona sehingga alur berjalan dari kiri-depan (penerimaan) ke be
 |---|---|---|
 | Penerimaan dan gudang (depan kiri) | freezer box 300 L existing dipindah ke sudut depan kiri (bekas rak besi), chiller upright stainless rapat ke meja counter | freezer ±1.114 × 616 × 847; chiller ±600 × 700 × 1.900 (perkiraan) |
 | Cuci dan prep (dinding belakang sisi kiri dan dinding kiri) | meja cuci stainless 2 bak; kabinet bawah tertutup (3 pintu, diperpanjang ke kanan menjadi ±1.400 mm) menyambung sink dengan top menerus; open cabinet atas di atas sink dan di atas meja prep (bawah 1.550 mm); rak piring 2 tingkat di atas sink; **deep fryer top table di ujung kanan kabinet bawah** (±0,75 m dari sink) | meja cuci 1.200 × 600 × 850; kabinet bawah ±1.400 × 600 × 850; open cabinet atas 1.200 + ±700 × 300 × 650; rak piring ±1.040 × 260 |
-| Masak (belakang kanan) | 2 unit Crown KT-01 (43 × 52 × 60 cm), Crown STV-2 di atas stand (702 × 305 × 349 + stand 587) yang diputar 90° (sisi panjang searah kedalaman, knob menghadap kanan),  satu exhaust hood ±1.950 × 850 mm (dari kiri fryer sampai ujung jalur masak); jalur masak bergeser ±0,6 m ke kanan dengan saluran ke plafon; satu tong sampah di ujung | |
+| Masak (belakang kanan) | 2 unit Crown KT-01 (43 × 52 × 60 cm), Crown STV-2 di atas stand (702 × 305 × 349 + stand 587) yang diputar 90° (sisi panjang searah kedalaman, knob menghadap kanan),  satu exhaust hood ±1.950 × 850 mm (dari kiri fryer sampai ujung jalur masak); jalur masak bergeser ±0,6 m ke kanan dengan saluran ke plafon; **meja stainless melintang** ±1.945 × 600 × 850 dari dinding belakang sampai meja counter (menempel dinding kanan) | |
 | Plating dan serah-terima (depan kanan) | meja counter existing (top kayu) dan jendela lipat, pass warmer opsional | 2.000 × 700 × 1.000 |
-| Penyimpanan beku | freezer box 300 L existing, di sudut depan kiri (lihat atas); pintu kanan sekarang bebas | |
+| Penyimpanan beku | freezer box 300 L existing, di sudut depan kiri (lihat atas); di posisi baru ini freezer tidak menutupi pintu kanan | |
 
 Hal yang perlu dipertimbangkan:
-- **Pintu kanan sekarang bebas** karena freezer dipindah. Jalur keluar kedua tersedia. Bagian atas freezer (±847 mm) sedikit menyentuh bawah jendela kiri (±840 mm), dan tutupnya membuka ke arah ruangan.
-- **Meja piring kotor dan lubang sampah dibuang.** Piring kotor masuk langsung ke sink; sisa makanan tidak punya tempat buang khusus di dekat sink. Tambahkan tong sampah di dekat sink bila perlu.
+- **Pintu kanan tertutup lagi oleh meja stainless melintang** (dinding belakang sampai meja counter, menempel dinding kanan). Jalur keluar kedua tidak tersedia, padahal ada gas bertekanan di ruangan; pertimbangkan menyisakan celah di depan pintu kanan. Bagian atas freezer (±847 mm) sedikit menyentuh bawah jendela kiri (±840 mm), dan tutupnya membuka ke arah ruangan.
+- **Meja piring kotor dan lubang sampah dibuang.** Piring kotor masuk langsung ke sink; sisa makanan tidak punya tempat buang khusus di dekat sink. Tong sampah di ujung kanan jalur masak dihapus; tambahkan tong sampah di tempat lain bila perlu.
 - **Fryer di ujung kanan kabinet bawah**, ±0,75 m dari sink, jadi risiko percikan air ke minyak panas lebih kecil; tetap pasang sekat percik. Bagian kiri kabinet jadi meja kerja prep di samping sink. Hood mulai dari sisi kiri fryer, jadi open cabinet atas bisa kembali ada di atas meja prep.
 - **Tidak ada pendingin di area prep.** Bahan dingin hanya di chiller upright di depan, ±2 m dari wok.
 - Dimensi dan daya deep fryer, serta dimensi chiller upright, tidak ada di Odoo; ukuran di model perkiraan.
@@ -122,7 +122,7 @@ Tanpa harga. Kecocokan: Sesuai = produk Odoo sama dengan yang dimodelkan; Mendek
 | 15 | MUH1006 | Blower 24 inch, 2.2kw | 1 | Pelengkap | untuk hood |
 | 16 | PTY | Instalasi Kitchen Ducting 3 Meter (Exhaust Hood) | 1 | Pelengkap | panjang saluran disesuaikan |
 | 17 | GEA0221 | S/S Commercial Refrigerated Cabinet Upright Chiller GEA URC-550-2DX | 1 | Mendekati | dimensi tidak ada di Odoo |
-| 18 | SVN-064 | TONG SAMPAH 60 L | 1 | Sesuai | tambah satu di dekat sink bila perlu |
+| 18 | HKA1024 | Custom Working Table 200x70x80 cm | 1 | Custom | meja stainless melintang, ubah ke ±1.945 × 600 × 850; alternatif GTR3012; tanpa foto di Odoo |
 | 19 | CRW-1019 | Instalasi Gas Pipa 5m | 1 | Pelengkap | jarak area gas ke jalur masak disesuaikan |
 | 20 | ACL1003 | Alat Pemadam Api (APAR) | 1 | Pelengkap | jumlah sesuai kebutuhan |
 | 21 | JTN-1005 | Food Holding Warmer Countertop (Patty & Bun) | 1 | Mendekati (opsional) | pass warmer; produk baru, stok belum ada |
