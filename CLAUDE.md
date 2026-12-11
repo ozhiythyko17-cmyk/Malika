@@ -4,10 +4,11 @@ Aturan ini dari pemilik proyek. Terapkan setiap kali membuat layout, jangan menu
 
 ## Hood dan ducting (standar, dari layout Bu Rini; acuan: `bu-rini/3d/Layout_3D_Dapur_Bu_Rini_v52_LKT_edit_mandiri.html`, bagian "Ducting hood BJLS kotak")
 - Ducting kotak BJLS (plat baja lapis seng, warna abu kebiruan, flens siku), bukan pipa bulat.
-- Susunan: 3 riser 35 × 35 cm dari hood naik ke 1 jalur utama, jalur utama menembus dinding lewat 1 lubang (bukan 3 lubang), di luar dinding ada axial fan, lalu end ducting 0,5 m sesudah fan.
+- Susunan: 3 riser 35 × 35 cm dari hood naik ke 1 jalur utama, jalur utama menembus dinding lewat 1 lubang (bukan 3 lubang), di luar dinding ada axial fan yang DITUTUP end ducting.
+- End ducting (acuan: `bu-rini/3d` v53 dan dokumen `Ducting_Fresh_Air_Bu_Rini`): duct PERSEGI, bukan bulat. Panjang 50 cm menutup fan, sisi atas lebih panjang dari sisi bawah (Bu Rini fresh air: atas 50, bawah 35; exhaust 20 inci: atas 68, bawah 38, lebar 74), ujung dipotong miring, sisi samping trapesium, tanpa jaring atau besi kecil di mulutnya, bingkai di dinding. Tujuannya fan tidak terlihat, terlindung hujan dan debu, rapi. Ukuran penampang menyesuaikan fan (16 inci: 50 cm).
 - Bingkai penutup celah di sisi dalam dinding dan pelat dudukan di sisi luar.
 - Ukuran jalur utama standar 50 × 50 cm; sesuaikan bila plafon rendah atau ada balok. Ukuran fan menyesuaikan kebutuhan (Bu Rini 20 inci).
-- Bentuk hood: ikuti hood Bu Rini, kecuali pemilik minta profil lain. Untuk Cafe Gulo Jowo (Ibu Hasta): hood tinggi belakang 50 cm dan depan 25 cm, bawah miring dari belakang ke depan, atas lurus; fan 16 inci; seluruh ducting (riser dan jalur utama) 35 × 35 cm; riser digeser sejauh mungkin ke kiri (balok plafon di x = 0).
+- Bentuk hood: ikuti hood Bu Rini, kecuali pemilik minta profil lain. Untuk Cafe Gulo Jowo (Ibu Hasta): hood tinggi belakang 50 cm dan depan 25 cm, bawah miring dari belakang ke depan, atas lurus; fan 16 inci dengan end ducting persegi 50 × 46 cm (atas 50, bawah 35); seluruh ducting (riser dan jalur utama) 35 × 35 cm; riser digeser sejauh mungkin ke kiri (balok plafon di x = 0).
 - Ucapan "ducting" berarti seluruh rangkaian itu, bukan pipa bulat di dinding.
 
 ## Aturan umum
