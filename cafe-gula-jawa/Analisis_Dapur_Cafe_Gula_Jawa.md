@@ -1,5 +1,5 @@
 # Analisis Dapur Cafe Gula Jawa, Sidoarjo
-Bahan presentasi (disimpan lengkap; versi slide akan dibuat saat diminta). Versi 12: referensi produk memakai data dan foto Odoo; daya kompor dikoreksi sesuai Odoo; STV-2 diputar 90°; fryer di atas kabinet bawah sink; rak besi dan meja piring kotor dibuang; freezer box dipindah ke bekas posisi rak; kabinet bawah sink diperpanjang ke kanan (1,4 m) dan jalur masak bergeser ke kanan; tong sampah kanan dihapus; meja stainless melintang dari dinding belakang ke meja counter.
+Bahan presentasi (disimpan lengkap; versi slide akan dibuat saat diminta). Versi 13: referensi produk memakai data dan foto Odoo; daya kompor dikoreksi sesuai Odoo; STV-2 diputar 90°; fryer di atas kabinet bawah sink; rak besi dan meja piring kotor dibuang; freezer box dipindah ke bekas posisi rak; kabinet bawah sink diperpanjang ke kanan (1,4 m) dan jalur masak bergeser ke kanan; tong sampah kanan dihapus; meja stainless melintang dari dinding belakang ke meja counter; gas noodle cooker 4 basket di ujungnya; kelompok jenis makanan ditambahkan (bagian 4A).
 
 Dasar analisis: model 3D kondisi existing (v26), foto survey, dan data ukuran dari survey. Ini bukan hasil pengamatan operasional langsung. Tanda **[perkiraan]** berarti angkanya perkiraan saya, belum diukur atau diverifikasi.
 
@@ -45,6 +45,22 @@ Perabot menempati sekitar **45% luas lantai** (±5,7 m² dari 12,6 m²). Lorong 
 6. **Ruang padat, panas, dan berisiko.** Dua kompresor menambah panas. Hood hanya menutup kompor tanam. Tabung LPG ada di dalam ruang.
 7. **Daya dan tekanan gas kompor kecil** (lihat bagian 5).
 
+## 4A. Kelompok jenis makanan dan beban per stasiun
+Sumber: tangkapan layar menu dari PIC (terpotong, hanya kategori "Burger - Mie - Nasi Goreng" dan "Makanan Khas - Tradisional"; minuman dan menu lain belum dinilai). Cara masak beberapa menu (misalnya Bakmi Ori dan Bakmi Jukut: goreng atau kuah) perlu dikonfirmasi ke dapur.
+
+| Kelompok | Menu (dari screenshot) | Cara masak | Stasiun di layout v13 | Risiko saat 20 pesanan |
+|---|---|---|---|---|
+| A. Goreng wok | Nasi Goreng 63 (telur ceplok, ayam); Bakmi Ori (+pangsit), Bakmi Ayam Yakiniku, Bakmi Daging Sapi, Bakmi Jukut (+sayur kering) bila digoreng | tumis api besar, 1 porsi per giliran | 2 wok Crown KT-01 | Rendah sampai sedang: dua juru masak wok bisa bersamaan |
+| B. Mie rebus dan kuah | Bakmi Ayam Rebus; Lontong Mie; mie yang direbus sebelum digoreng | rebus mie per porsi, siram kuah | **Gas noodle cooker top table 4 basket** (ujung belakang meja melintang) + STV-2 untuk kuah | Sedang: 4 basket = 4 porsi sekaligus; air dan saluran buang di pojok kanan belakang perlu disiapkan |
+| C. Sayur berkuah santan | Sayur Lodeh Telur, Sayur Lodeh Empal (+nasi/lontong) | dimasak dalam panci besar sebelumnya, ditahan hangat, disajikan per porsi | STV-2 (2 tungku); belum ada penahan panas khusus | Sedang: butuh bain-marie atau panci penahan panas supaya tungku tidak terpakai terus |
+| D. Pecel dan gado-gado | Pecel Peyek, Pecel Telur, Pecel Empal (+nasi/lontong); Gado-Gado | rebus sayur, rakit dingin, siram bumbu kacang | STV-2 untuk rebus sayur; meja stainless melintang untuk perakitan | Sedang: perebusan sayur berebut dengan kelompok B dan C |
+| E. Nasi dan lauk | Nasi Bali Telur, Nasi Bali Empal (dan sejenisnya) | nasi + lauk goreng atau bumbu | rice cooker atau penghangat nasi (belum ada di layout), fryer untuk lauk | Sedang: tempat nasi belum ditentukan |
+| F. Lauk goreng dan pelengkap | Telur ceplok, empal, peyek, pangsit, kerupuk | goreng rendam atau di wajan | Deep fryer top table (ujung kanan kabinet bawah) | Rendah sampai sedang: banyak bisa disiapkan sebelumnya |
+| G. Panggang datar | Burger Beef (100 gr daging) | panggang patty di griddle, bun dipanaskan | **belum ada alat** (opsi di Odoo: griddle countertop Crown RQP-400 `CRW-1060`, penghangat patty dan bun `JTN-1005`) | Tinggi bila burger sering dipesan |
+| H. Nasi, lontong, dan bumbu | Nasi, lontong, bumbu pecel/kacang, kuah | disiapkan sebelumnya | chiller upright, freezer, kabinet bawah | Rendah bila disiapkan sebelum jam ramai |
+
+Kesimpulan awal: menu goreng (A, F) paling aman. Kelompok yang paling perlu perhatian saat ramai adalah B, C, dan D (semuanya memakai air panas dan kuah), E (nasi), dan G (burger, belum ada alatnya).
+
 ## 5. Analisis daya dan tekanan gas
 ### 5.1 Daya kompor
 | Model Rinnai | Daya |
@@ -75,7 +91,7 @@ Peralatan baru yang diusulkan (data dari Odoo, sumber utama):
 - Penguapan tabung 12 kg yang terus-menerus kira-kira 1–1,5 kg/jam **[patokan umum, belum diverifikasi]**. Untuk ≈ 2,6 kg/jam perlu minimal 2 tabung dalam manifold (atau suplai terpusat), dengan regulator sesuai tekanan masing-masing kompor.
 - Pengukuran yang disarankan: tekanan dinamis di ujung selang tiap kompor dengan semua tungku menyala, tekanan keluar regulator, panjang dan diameter selang, jumlah percabangan, ukuran tabung.
 
-## 6. Layout rekomendasi (file 3D: REKOMENDASI v12)
+## 6. Layout rekomendasi (file 3D: REKOMENDASI v13)
 Arahan dari pemilik proyek: perabot existing boleh diganti, termasuk kompor yang jelas menghambat. Freezer lama tidak dibuang dan freezer upright tidak dipakai. Rak besi dan meja piring kotor dibuang; freezer box dipindah ke bekas posisi rak besi. Dinding belakang dari exhaust sampai dinding kiri: kabinet bawah tertutup biasa yang menyambung dengan sink, open cabinet di atas, dan rak piring di atas sink di bawah kabinet. Kompor tidak banyak: 2 unit Crown KT-01, kompor stove 2 tungku Crown, dan deep fryer gas top table. Referensi produk memakai data dan foto dari Odoo.
 
 Di file 3D, tiap produk bisa diklik (atau diketuk di HP) untuk melihat foto produk dari Odoo, kode dan nama Odoo, qty, tingkat kecocokan, ukuran, fungsi, alasan penempatan, catatan, dan kebutuhan utilitas. Layout kondisi existing versi terakhir disimpan terpisah (EXISTING FINAL v26).
@@ -86,7 +102,7 @@ Prinsip: pisahkan zona sehingga alur berjalan dari kiri-depan (penerimaan) ke be
 |---|---|---|
 | Penerimaan dan gudang (depan kiri) | freezer box 300 L existing dipindah ke sudut depan kiri (bekas rak besi), chiller upright stainless rapat ke meja counter | freezer ±1.114 × 616 × 847; chiller ±600 × 700 × 1.900 (perkiraan) |
 | Cuci dan prep (dinding belakang sisi kiri dan dinding kiri) | meja cuci stainless 2 bak; kabinet bawah tertutup (3 pintu, diperpanjang ke kanan menjadi ±1.400 mm) menyambung sink dengan top menerus; open cabinet atas di atas sink dan di atas meja prep (bawah 1.550 mm); rak piring 2 tingkat di atas sink; **deep fryer top table di ujung kanan kabinet bawah** (±0,75 m dari sink) | meja cuci 1.200 × 600 × 850; kabinet bawah ±1.400 × 600 × 850; open cabinet atas 1.200 + ±700 × 300 × 650; rak piring ±1.040 × 260 |
-| Masak (belakang kanan) | 2 unit Crown KT-01 (43 × 52 × 60 cm), Crown STV-2 di atas stand (702 × 305 × 349 + stand 587) yang diputar 90° (sisi panjang searah kedalaman, knob menghadap kanan),  satu exhaust hood ±1.950 × 850 mm (dari kiri fryer sampai ujung jalur masak); jalur masak bergeser ±0,6 m ke kanan dengan saluran ke plafon; **meja stainless melintang** ±1.945 × 600 × 850 dari dinding belakang sampai meja counter (menempel dinding kanan) | |
+| Masak (belakang kanan) | 2 unit Crown KT-01 (43 × 52 × 60 cm), Crown STV-2 di atas stand (702 × 305 × 349 + stand 587) yang diputar 90° (sisi panjang searah kedalaman, knob menghadap kanan),  satu exhaust hood ±2.780 × 850 mm (dari kiri fryer sampai dinding kanan, menutupi noodle cooker); jalur masak bergeser ±0,6 m ke kanan dengan saluran ke plafon; **meja stainless melintang** ±1.945 × 600 × 850 dari dinding belakang sampai meja counter (menempel dinding kanan), dengan **gas noodle cooker top table 4 basket** (±600 × 550 × 400) di ujung belakangnya | |
 | Plating dan serah-terima (depan kanan) | meja counter existing (top kayu) dan jendela lipat, pass warmer opsional | 2.000 × 700 × 1.000 |
 | Penyimpanan beku | freezer box 300 L existing, di sudut depan kiri (lihat atas); di posisi baru ini freezer tidak menutupi pintu kanan | |
 
@@ -118,11 +134,12 @@ Tanpa harga. Kecocokan: Sesuai = produk Odoo sama dengan yang dimodelkan; Mendek
 | 11 | GTR1017 | GETRA Double Adjusted Wall Shelves 1000x320x580 mm | 1 | Mendekati | open cabinet atas di atas meja prep ±700 mm; perlu custom |
 | 12 | PTY1092 | Rak Piring 4 Tier | 1 | Mendekati | rak piring 2 tingkat menggantung; di Odoo tanpa foto |
 | 13 | — | (meja piring kotor dibuang dari layout) | — | — | |
-| 14 | HKAHOOD | Exhaust Hood Custom | 1 | Custom | ±1.950 × 850 mm |
+| 14 | HKAHOOD | Exhaust Hood Custom | 1 | Custom | ±2.780 × 850 mm |
 | 15 | MUH1006 | Blower 24 inch, 2.2kw | 1 | Pelengkap | untuk hood |
 | 16 | PTY | Instalasi Kitchen Ducting 3 Meter (Exhaust Hood) | 1 | Pelengkap | panjang saluran disesuaikan |
 | 17 | GEA0221 | S/S Commercial Refrigerated Cabinet Upright Chiller GEA URC-550-2DX | 1 | Mendekati | dimensi tidak ada di Odoo |
 | 18 | HKA1024 | Custom Working Table 200x70x80 cm | 1 | Custom | meja stainless melintang, ubah ke ±1.945 × 600 × 850; alternatif GTR3012; tanpa foto di Odoo |
+| 18A | PTY1191 | NOODLE BOILER 4 HOLE | 1 | Mendekati | gas noodle cooker top table 4 basket; tanpa foto dan dimensi di Odoo; alternatif top table 6 basket: GTR2144, GTR1003 |
 | 19 | CRW-1019 | Instalasi Gas Pipa 5m | 1 | Pelengkap | jarak area gas ke jalur masak disesuaikan |
 | 20 | ACL1003 | Alat Pemadam Api (APAR) | 1 | Pelengkap | jumlah sesuai kebutuhan |
 | 21 | JTN-1005 | Food Holding Warmer Countertop (Patty & Bun) | 1 | Mendekati (opsional) | pass warmer; produk baru, stok belum ada |
