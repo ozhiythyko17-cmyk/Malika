@@ -16,7 +16,7 @@ Aturan ini dari pemilik proyek. Terapkan setiap kali membuat layout, jangan menu
 ## Aturan umum
 - Odoo hanya dibaca, jangan menulis ke Odoo. Jangan kirim apa pun ke luar tanpa perintah.
 - Dokumen internal berisi harga atau margin tidak boleh masuk layout atau materi untuk pelanggan.
-- Produk di layout harus merujuk produk Odoo (kode, foto, dimensi) supaya admin bisa membuat SO. Pakai foto Odoo; render 3D hanya bila tidak ada foto.
+- Produk katalog di layout merujuk produk Odoo (kode, foto, dimensi) supaya admin bisa membuat SO; pakai foto Odoo, render 3D hanya bila tidak ada foto. Produk CUSTOM jangan dipetakan ke SKU produk lain: berikan spesifikasi (ukuran, bahan, konfigurasi) ke sesi admin dan biarkan admin menginput produk baru bila tidak ada yang sesuai persis.
 - Layout 3D: tidak ada teks saat pertama dibuka (label lewat menu), tidak ada tombol di kanan bawah, UI rapi dengan sedikit tombol, tiap alat bisa diklik dan menampilkan info dengan foto. Sentuh: 1 jari putar, 2 jari geser, cubit zoom; mouse: kiri putar, Shift/kanan geser, roda zoom.
 - Untuk Ibu Hasta: meja counter kayu existing diganti kabinet stainless 2.000 × 700 × 1.000 (CRW-1016, 4 pintu sliding); kabinet sink 2 pintu sliding; isi kabinet counter dibagi 2 (kanan 3 susun, kiri 2 susun dengan shelf bisa dilepas).
 - Terapkan instruksi pemilik secara harfiah; jangan menukar posisi alat atas inisiatif sendiri.

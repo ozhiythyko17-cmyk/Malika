@@ -117,39 +117,47 @@ Hal yang perlu dipertimbangkan:
 - Hood dan kapasitas hisap dihitung ulang untuk beban panas jalur masak baru (≈ 34 kW tanpa fryer, bila KT-01 ≈ 8 kW), plus udara pengganti.
 - Detektor gas, katup tutup darurat, dan sistem pemadam di saluran hood tidak ada padanannya di Odoo (lihat bagian 7).
 
-## 7. Daftar peralatan untuk Sales Order (referensi kode Odoo)
-Tanpa harga. Kecocokan: Sesuai = produk Odoo sama dengan yang dimodelkan; Mendekati = produk mirip, perlu konfirmasi; Custom = produk dasar dengan ukuran atau konfigurasi khusus.
+## 7. Daftar peralatan untuk Sales Order
+Tanpa harga. Bagian A: produk katalog yang ada di Odoo (pakai SKU). Bagian B: produk custom, dijelaskan lewat spesifikasi saja; admin menginput sebagai produk baru bila tidak ada produk Odoo yang sesuai persis. Jangan memakai SKU produk lain sebagai pengganti barang custom.
 
-| No | Kode Odoo | Nama produk di Odoo | Qty | Kecocokan | Catatan |
-|---|---|---|---|---|---|
-| 1 | CRW-1040 | Kompor Kwali Range High Pressure Crown KT-01 | 2 | Sesuai | 43 × 52 × 60 cm; daya perlu dikonfirmasi |
-| 2 | TGR1106 | Paket regulator High pressure | 2 | Pelengkap | satu per KT-01 |
-| 3 | CRW-1030 | Kompor Gas 2 Tungku (STV-2) | 1 | Sesuai | + stand opsional STV-2 (308 × 689 × 587 mm) |
-| 4 | TGR1105 | Paket regulator Low pressure | 1 | Pelengkap | untuk STV-2; fryer menyesuaikan tipe |
-| 5 | GTR2195 | Gas Deep Fryer Table Top GETRA GF-73 | 1 | Mendekati | tipe belum final; alternatif GTR2194 GF-71, GTR2196 GF-101G, GTR2197 GF-102G |
-| 6 | (HKA1024) | meja khusus di item 18 menjadi dudukan fryer dan noodle cooker | — | — | tidak perlu SKU tambahan |
-| 7 | SVN-022 | WASTAFEL DOUBLE SINK/BASIN 120 | 1 | Sesuai | 1200 × 600 × 800 + splash 110; alternatif CRW-1003 (1200 × 750 × 850) |
-| 8 | CRW-1002 | Grease Trap w/Strainer w/Cover Top (Fotec S/S 201) | 1 | Pelengkap | saluran buang sink |
-| 9 | CRW-1016 | Custom Table (Cabinet) 100x70x85 cm (Fotec S/S 201) | 1 | Custom | ubah ke ±920 × 600 × 850, 2 pintu sliding; menyambung sink sampai meja fryer dan noodle cooker |
-| 10 | GTR3017 | Double Adjusted Wall Shelves GETRA AWS-120 | 1 | Mendekati | open cabinet atas 1.200 mm di atas sink; perlu custom bentuk kabinet |
-| 11 | GTR1017 | GETRA Double Adjusted Wall Shelves 1000x320x580 mm | 1 | Mendekati | open cabinet atas di atas meja prep ±700 mm; perlu custom |
-| 12 | PTY1092 | Rak Piring 4 Tier | 1 | Mendekati | rak piring 2 tingkat menggantung; di Odoo tanpa foto |
-| 13 | — | (meja piring kotor dibuang dari layout) | — | — | |
-| 14 | HKAHOOD | Exhaust Hood Custom | 1 | Custom | ±2.680 × 850 mm, tinggi belakang 500 mm dan depan 250 mm, bawah miring dari belakang ke depan, atas lurus, tepi depan bawah 1.800 mm dari lantai |
-| 15 | ADC006 | Wall Exhaust Fan 16 Inch | 1 | Sesuai (16 inci) | fan exhaust 16 inci (Ø406 mm) di lubang dinding kanan; debit dan daya konfirmasi vendor; alternatif MHM1014 Fan 16 inch (low noise), tanpa foto |
-| 16 | PTY | Instalasi Kitchen Ducting 3 Meter (Exhaust Hood) | 1 paket (2 riser + jalur utama + end ducting penutup fan 500 mm) | Pelengkap | BJLS kotak, 1 lubang dinding kanan; panjang disesuaikan |
-| 17A | CRW-1016 | Custom Table (Cabinet) 100x70x85 cm (Fotec S/S 201) | 1 (total CRW-1016 = 2 bersama item 9) | Custom | kabinet counter pengganti meja kayu, ubah ke ±2.000 × 700 × 1.000, 4 pintu sliding di sisi dapur; isi dibagi 2 dengan sekat tengah: sisi kanan 3 susun (2 shelf tetap), sisi kiri 2 susun (1 shelf bisa dilepas); foto Odoo tersedia |
-| 17 | GEA0221 | S/S Commercial Refrigerated Cabinet Upright Chiller GEA URC-550-2DX | 1 | Mendekati | dimensi tidak ada di Odoo |
-| 18B | GTR3017 / GTR1017 | Wall shelves stainless (acuan open cabinet atas dinding kanan) | 1 | Custom | ±1.020 × 300 × 650; sama jenisnya dengan open cabinet atas sink |
-| 18 | HKA1024 | Custom Working Table 200x70x80 cm | 1 | Custom | meja khusus deep fryer dan noodle cooker, ubah ke ±1.250 × 600 × 500 dengan rak bawah; alternatif GTR3012; tanpa foto di Odoo (render tersedia) |
-| 18A | PTY1191 | NOODLE BOILER 4 HOLE | 1 | Mendekati | gas noodle cooker top table 4 basket; tanpa foto dan dimensi di Odoo; alternatif top table 6 basket: GTR2144, GTR1003 |
-| 19 | CRW-1019 | Instalasi Gas Pipa 5m | 1 | Pelengkap | jarak area gas ke jalur masak disesuaikan |
-| 20 | ACL1003 | Alat Pemadam Api (APAR) | 1 | Pelengkap | jumlah sesuai kebutuhan |
-| 21 | JTN-1005 | Food Holding Warmer Countertop (Patty & Bun) | 1 | Mendekati (opsional) | pass warmer; produk baru, stok belum ada |
+### A. Produk katalog (pakai SKU Odoo)
 
-Tidak ada padanannya di Odoo (perlu item baru atau jasa): detektor gas, katup tutup darurat, sistem pemadam di saluran hood, manifold gas multi-tabung, open cabinet atas sebagai produk jadi.
+| No | Kode Odoo | Nama produk di Odoo | Qty | Catatan |
+|---|---|---|---|---|
+| 1 | CRW-1040 | Kompor Kwali Range High Pressure Crown KT-01 | 2 | 43 × 52 × 60 cm; daya perlu dikonfirmasi |
+| 2 | TGR1106 | Paket regulator High pressure | 2 | satu per KT-01 |
+| 3 | CRW-1030 | Kompor Gas 2 Tungku (STV-2) | 1 | + stand opsional STV-2 (308 × 689 × 587 mm), diputar 90° |
+| 4 | TGR1105 | Paket regulator Low pressure | 1 | untuk STV-2; fryer menyesuaikan tipe |
+| 5 | GTR2195 | Gas Deep Fryer Table Top GETRA GF-73 | 1 | tipe belum final; alternatif GTR2194 GF-71, GTR2196 GF-101G, GTR2197 GF-102G |
+| 6 | SVN-022 | WASTAFEL DOUBLE SINK/BASIN 120 | 1 | 1200 × 600 × 800 + splash 110 |
+| 7 | CRW-1002 | Grease Trap w/Strainer w/Cover Top (Fotec S/S 201) | 1 | saluran buang sink |
+| 8 | ADC006 | Wall Exhaust Fan 16 Inch | 1 | fan exhaust 16 inci (Ø406 mm) di lubang dinding kanan; debit dan daya konfirmasi vendor; alternatif MHM1014 Fan 16 inch (low noise) |
+| 9 | GEA0221 | S/S Commercial Refrigerated Cabinet Upright Chiller GEA URC-550-2DX | 1 | dimensi tidak ada di Odoo |
+| 10 | CRW-1019 | Instalasi Gas Pipa 5m | 1 | jarak area gas ke jalur masak disesuaikan |
+| 11 | ACL1003 | Alat Pemadam Api (APAR) | 1 | jumlah sesuai kebutuhan |
+| 12 | JTN-1005 | Food Holding Warmer Countertop (Patty & Bun) | 1 | pass warmer, opsional |
+
+### B. Produk custom (spesifikasi; input produk baru bila belum ada yang sesuai persis)
+
+Semua bahan stainless kecuali dinyatakan lain. Ukuran P × L × T mm.
+
+| No | Barang | Qty | Ukuran | Spesifikasi |
+|---|---|---|---|---|
+| C1 | Kabinet bawah sink | 1 | ±920 × 600 × 850 | tertutup, 2 pintu sliding 2 jalur dengan handle, top stainless menerus dengan sink, 4 kaki |
+| C2 | Kabinet counter | 1 | ±2.000 × 700 × 1.000 | pengganti meja counter kayu; top stainless; 4 pintu sliding 2 jalur di sisi dapur; 4 kaki; isi dibagi 2 dengan sekat tengah: sisi kanan (dekat dinding kanan) 3 susun dengan 2 shelf tetap, sisi kiri 2 susun dengan 1 shelf yang bisa dilepas (pasak) |
+| C3 | Meja khusus noodle cooker dan deep fryer | 1 | ±1.250 × 600 × 500 | meja stainless dengan rak bawah terbuka, 6 kaki (4 sudut + 2 tengah), tinggi 500 mm |
+| C4 | Gas noodle cooker top table 4 basket | 1 | ±600 × 550 × 400 | gas tekanan rendah (2.800 Pa), 4 basket, kran isi air; di atas C3 |
+| C5 | Open cabinet atas di atas sink | 1 | ±1.200 × 300 × 650 | tanpa pintu, 1 rak, digantung di dinding, bawah 1.550 mm dari lantai |
+| C6 | Open cabinet atas di atas meja prep | 1 | ±700 × 300 × 650 | tanpa pintu, 1 rak, digantung di dinding, bawah 1.550 mm |
+| C7 | Open cabinet atas di dinding kanan | 1 | ±1.020 × 300 × 650 | tanpa pintu, 1 rak, digantung di dinding kanan, bawah 1.550 mm |
+| C8 | Rak piring gantung | 1 | ±1.040 × 260 | 2 tingkat, menggantung di bawah open cabinet atas sink |
+| C9 | Exhaust hood | 1 | ±2.680 × 850 | tinggi belakang 500 dan depan 250 mm; bawah miring dari belakang ke depan, atas lurus; tepi depan bawah 1.800 mm dari lantai; filter baffle; 2 lubang riser 350 × 350 |
+| C10 | Ducting BJLS kotak | 1 paket | 350 × 350 | 2 riser 350 × 350 dari hood naik ke 1 jalur utama 350 × 350 (±2,2 m) menembus dinding kanan lewat 1 lubang; flens siku; bingkai penutup celah dinding; sisi atas ducting ±150 mm dari plafon (2.741 mm) |
+| C11 | End ducting penutup fan | 1 | 500 × 440, panjang 500 | duct persegi BJLS di luar dinding menutup axial fan; sisi atas 500, sisi bawah 350, ujung miring, sisi samping trapesium, tanpa jaring, bingkai di dinding |
+
+Tidak ada padanannya di Odoo (jasa atau item baru): detektor gas, katup tutup darurat, sistem pemadam di saluran hood, manifold gas multi-tabung.
 Barang existing yang dipakai ulang dan tidak masuk SO: jendela lipat 4 daun, freezer box 300 L (acuan gambar GEA0003; dipindah ke sudut depan kiri).
-Dibuang dari layout: rak besi 5 susun, meja piring kotor.
+Dibuang dari layout: rak besi 5 susun, meja piring kotor, meja counter kayu.
 Tidak dipakai lagi di jalur masak: kompor tanam, kompor Rinnai, kulkas 2 pintu, meja belakang 3,9 m dan meja Rinnai.
 
 ## 8. Data yang masih dibutuhkan
