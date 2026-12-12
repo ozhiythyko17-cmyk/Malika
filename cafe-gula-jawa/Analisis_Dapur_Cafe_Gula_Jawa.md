@@ -1,5 +1,5 @@
 # Analisis Dapur Cafe Gula Jawa, Sidoarjo
-Bahan presentasi (disimpan lengkap; versi slide akan dibuat saat diminta). Versi 35 (kulkas klien existing dikembalikan; layout mengikuti penawaran S00482 sepenuhnya: sink dan kabinet sink tinggi 800 mm, hood 2,5 m, fan 14 inci, chiller dan pass warmer dihapus karena tidak ada di penawaran; mengikuti penawaran S00482: fan 14 inci, sink TGR1036, instalasi gas PTY1199, regulator LP 3; kode open cabinet mengikuti S00482 terbaru; kartu produk custom di layout memakai kode HKA dari S00482; isi kabinet counter dibagi 2: kanan 3 susun, kiri 2 susun dengan shelf bisa dilepas; meja counter kayu diganti kabinet stainless 4 pintu sliding; kabinet sink 2 pintu sliding; deep fryer dan noodle cooker berjajar di dinding belakang di atas meja khusus tinggi 500 mm; hotline merapat ke dinding kanan; tepi depan hood 1.800 mm dari lantai; ducting 350 × 350 mm, 2 riser, atas ducting ±150 mm dari plafon; fan exhaust 16 inci; end ducting persegi miring seperti Bu Rini): referensi produk memakai data dan foto Odoo; daya kompor dikoreksi sesuai Odoo; STV-2 diputar 90°; kabinet sliding door di kanan dihapus; deep fryer dan noodle cooker berjajar di dinding belakang di atas meja stainless khusus (tinggi 500 mm); hood sampai dinding kanan; pintu kanan direkomendasikan ditutup; rak besi dan meja piring kotor dibuang; freezer box dipindah ke bekas posisi rak; kabinet bawah sink ±0,92 m sampai meja fryer dan noodle cooker, jalur masak merapat ke dinding kanan; tong sampah kanan dihapus; kelompok jenis makanan ditambahkan (bagian 4A).
+Bahan presentasi (disimpan lengkap; versi slide akan dibuat saat diminta). Versi 36 (jarak hotline: fryer ke KT-01 10 cm, antar KT-01 20 cm, KT-01 ke STV-2 20 cm; kulkas klien existing dikembalikan; layout mengikuti penawaran S00482 sepenuhnya: sink dan kabinet sink tinggi 800 mm, hood 2,5 m, fan 14 inci, chiller dan pass warmer dihapus karena tidak ada di penawaran; mengikuti penawaran S00482: fan 14 inci, sink TGR1036, instalasi gas PTY1199, regulator LP 3; kode open cabinet mengikuti S00482 terbaru; kartu produk custom di layout memakai kode HKA dari S00482; isi kabinet counter dibagi 2: kanan 3 susun, kiri 2 susun dengan shelf bisa dilepas; meja counter kayu diganti kabinet stainless 4 pintu sliding; kabinet sink 2 pintu sliding; deep fryer dan noodle cooker berjajar di dinding belakang di atas meja khusus tinggi 500 mm; hotline merapat ke dinding kanan; tepi depan hood 1.800 mm dari lantai; ducting 350 × 350 mm, 2 riser, atas ducting ±150 mm dari plafon; fan exhaust 16 inci; end ducting persegi miring seperti Bu Rini): referensi produk memakai data dan foto Odoo; daya kompor dikoreksi sesuai Odoo; STV-2 diputar 90°; kabinet sliding door di kanan dihapus; deep fryer dan noodle cooker berjajar di dinding belakang di atas meja stainless khusus (tinggi 500 mm); hood sampai dinding kanan; pintu kanan direkomendasikan ditutup; rak besi dan meja piring kotor dibuang; freezer box dipindah ke bekas posisi rak; kabinet bawah sink ±0,92 m sampai meja fryer dan noodle cooker, jalur masak merapat ke dinding kanan; tong sampah kanan dihapus; kelompok jenis makanan ditambahkan (bagian 4A).
 
 Dasar analisis: model 3D kondisi existing (v26), foto survey, dan data ukuran dari survey. Ini bukan hasil pengamatan operasional langsung. Tanda **[perkiraan]** berarti angkanya perkiraan saya, belum diukur atau diverifikasi.
 
@@ -118,7 +118,7 @@ Hal yang perlu dipertimbangkan:
 - Detektor gas, katup tutup darurat, dan sistem pemadam di saluran hood tidak ada padanannya di Odoo (lihat bagian 7).
 
 ## 7. Daftar peralatan untuk Sales Order (mengikuti penawaran S00482)
-Tanpa harga. Daftar ini mengikuti isi penawaran S00482 (Cafe Gulo Jowo, Ibu Hasta) yang dibuat sesuai perintah pemilik proyek. Layout 3D disesuaikan dengan penawaran ini.
+Tanpa harga. Jarak di area hotline (sesuai perintah pemilik): deep fryer ke KT-01 10 cm, antar KT-01 20 cm, KT-01 ke STV-2 20 cm. Daftar ini mengikuti isi penawaran S00482 (Cafe Gulo Jowo, Ibu Hasta) yang dibuat sesuai perintah pemilik proyek. Layout 3D disesuaikan dengan penawaran ini.
 
 | Area | Kode Odoo | Produk | Qty | Catatan |
 |---|---|---|---|---|
@@ -131,13 +131,13 @@ Tanpa harga. Daftar ini mengikuti isi penawaran S00482 (Cafe Gulo Jowo, Ibu Hast
 | Masak | HKA1044 | Custom Working Table 125 × 60 × 50 cm | 1 | dengan rak bawah; dudukan fryer dan noodle cooker |
 | Masak | PTY1199 | Instalasi Gas | 1 | |
 | Cuci dan persiapan | X TGR1036 | Kitchen Basin/Sink 2 mata + 2 Keran (Hot/Cold) (HEAVY DUTY) | 1 | 120 × 60 × 80 cm |
-| Cuci dan persiapan | HKA1053 | Custom Cabinet Sink 2 Pintu Sliding 120 × 60 × 80 cm | 1 | rata dan sejajar dengan sink; di model ±112 cm karena panjang dinding |
+| Cuci dan persiapan | HKA1053 | Custom Cabinet Sink 2 Pintu Sliding 120 × 60 × 80 cm | 1 | rata dan sejajar dengan sink; di model ±65 cm karena jarak antar kompor |
 | Cuci dan persiapan | HKA1054 | Custom Cabinet Counter 4 Pintu Sliding 200 × 70 × 100 cm | 1 | kanan 3 susun (2 shelf tetap), kiri 2 susun (1 shelf bisa dilepas) |
 | Cuci dan persiapan | HKA1060 | Custom Open Cabinet Gantung 120 × 30 × 65 cm | 1 | di atas sink |
-| Cuci dan persiapan | HKA1062 | Custom Open Cabinet Gantung 70 × 30 × 65 cm | 1 | di atas meja prep |
+| Cuci dan persiapan | HKA1062 | Custom Open Cabinet Gantung 70 × 30 × 65 cm | 1 | di atas meja prep; di model ±64 cm supaya tidak menabrak hood |
 | Cuci dan persiapan | HKA1061 | Custom Open Cabinet Gantung 102 × 30 × 65 cm | 1 | di dinding kanan |
 | Cuci dan persiapan | HKA1056 | Custom Rak Piring Gantung 2 Tingkat 104 × 26 cm | 1 | di bawah open cabinet atas sink |
-| Hood dan exhaust | MUH-1001 | Hood Stainless S/S 201 | 2,5 m | tinggi belakang 500, depan 250 mm; tepi depan 1.800 mm dari lantai |
+| Hood dan exhaust | MUH-1001 | Hood Stainless S/S 201 | 2,5 m | tinggi belakang 500, depan 250 mm; tepi depan 1.800 mm dari lantai; di model ±2,9 m supaya meja fryer dan seluruh hotline tertutup |
 | Hood dan exhaust | HKA1051 | Paket Ducting Exhaust 3 m | 4 | 2 riser, jalur utama, ducting akhir 500 × 460 mm, BJLS 350 × 350 mm |
 | Hood dan exhaust | MHM1009 | Fan Cke 14 Inch | 1 | Ø356 mm di lubang dinding kanan |
 

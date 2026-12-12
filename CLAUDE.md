@@ -21,5 +21,6 @@ Aturan ini dari pemilik proyek. Terapkan setiap kali membuat layout, jangan menu
 - Untuk Ibu Hasta: meja counter kayu existing diganti kabinet stainless 2.000 × 700 × 1.000 (CRW-1016, 4 pintu sliding); kabinet sink 2 pintu sliding; isi kabinet counter dibagi 2 (kanan 3 susun, kiri 2 susun dengan shelf bisa dilepas).
 - Bila user bilang "ikutin penawaran" / "update berdasarkan penawaran": baca SO di Odoo (hanya baca) dan jadikan itu sumber kebenaran untuk produk, kode, ukuran, qty, dan item yang digambar; barang yang tidak ada di SO tidak digambar. Jangan berdebat atau memberi catatan panjang soal perbedaan; sesuaikan layout, laporkan singkat. Sesi admin membuat penawaran atas perintah user.
 - Barang milik klien yang tidak diganti (kulkas 2 pintu, freezer box 300 L, jendela lipat) tetap digambar di posisi layout existing walau tidak masuk penawaran.
+- Jarak area hotline Ibu Hasta: deep fryer ke KT-01 10 cm, antar KT-01 20 cm, KT-01 ke STV-2 20 cm.
 - Terapkan instruksi pemilik secara harfiah; jangan menukar posisi alat atas inisiatif sendiri.
 - Balas dalam bahasa Indonesia, ringkas. Kirim file dengan SendUserFile, termasuk file HTML bersama zip.
