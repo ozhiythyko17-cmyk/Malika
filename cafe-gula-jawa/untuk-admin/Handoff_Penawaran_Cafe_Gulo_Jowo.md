@@ -1,10 +1,10 @@
 # Bahan penawaran: Cafe Gulo Jowo (Ibu Hasta), draft S00482
 
-Untuk sesi admin/penawaran. Berasal dari layout 3D rekomendasi **v31** (file `Layout_3D_Dapur_Cafe_Gula_Jawa_REKOMENDASI_v31.html` dan zip Netlify di folder induk) dan dokumen `Analisis_Dapur_Cafe_Gula_Jawa.md` bagian 7. Tanpa harga; harga dan HPP diisi admin.
+Untuk sesi admin/penawaran. Berasal dari layout 3D rekomendasi **v32** (file `Layout_3D_Dapur_Cafe_Gula_Jawa_REKOMENDASI_v32.html` dan zip Netlify di folder induk) dan dokumen `Analisis_Dapur_Cafe_Gula_Jawa.md` bagian 7. Tanpa harga; harga dan HPP diisi admin.
 
 **Aturan dari user:** untuk produk custom, jangan dipetakan ke SKU produk lain. Cukup pakai spesifikasi di bagian B dan input sebagai produk baru bila di Odoo tidak ada yang sesuai persis. SKU hanya dipakai untuk produk katalog di bagian A.
 
-Catatan: layout masih bisa direvisi pemilik proyek. Qty dan ukuran mengikuti v31.
+Catatan: layout masih bisa direvisi pemilik proyek. Qty dan ukuran mengikuti v32.
 
 ## A. Produk katalog (pakai SKU Odoo)
 
