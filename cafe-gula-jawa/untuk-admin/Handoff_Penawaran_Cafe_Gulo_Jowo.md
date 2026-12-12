@@ -1,6 +1,6 @@
 # Layout Cafe Gulo Jowo mengikuti penawaran S00482
 
-Layout 3D rekomendasi **v38** (`Layout_3D_Dapur_Cafe_Gula_Jawa_REKOMENDASI_v38.html`) disusun mengikuti isi penawaran S00482 (Ibu Hasta), yang dibuat sesi admin atas perintah pemilik proyek. Penawaran adalah acuan; daftar item ada di `Analisis_Dapur_Cafe_Gula_Jawa.md` bagian 7. Tanpa harga.
+Layout 3D rekomendasi **v39** (`Layout_3D_Dapur_Cafe_Gula_Jawa_REKOMENDASI_v39.html`) disusun mengikuti isi penawaran S00482 (Ibu Hasta), yang dibuat sesi admin atas perintah pemilik proyek. Penawaran adalah acuan; daftar item ada di `Analisis_Dapur_Cafe_Gula_Jawa.md` bagian 7. Tanpa harga.
 
 Perbedaan kecil antara layout dan penawaran (kabari admin bila layout berubah lagi):
 - Jarak hotline (perintah pemilik): deep fryer ke KT-01 10 cm, antar KT-01 20 cm, KT-01 ke STV-2 20 cm.
