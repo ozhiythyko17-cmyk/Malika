@@ -1,10 +1,10 @@
 # Bahan penawaran: Cafe Gulo Jowo (Ibu Hasta), draft S00482
 
-Untuk sesi admin/penawaran. Berasal dari layout 3D rekomendasi **v32** (file `Layout_3D_Dapur_Cafe_Gula_Jawa_REKOMENDASI_v32.html` dan zip Netlify di folder induk) dan dokumen `Analisis_Dapur_Cafe_Gula_Jawa.md` bagian 7. Tanpa harga; harga dan HPP diisi admin.
+Untuk sesi admin/penawaran. Berasal dari layout 3D rekomendasi **v33** (file `Layout_3D_Dapur_Cafe_Gula_Jawa_REKOMENDASI_v33.html` dan zip Netlify di folder induk) dan dokumen `Analisis_Dapur_Cafe_Gula_Jawa.md` bagian 7. Tanpa harga; harga dan HPP diisi admin.
 
 **Aturan dari user:** untuk produk custom, jangan dipetakan ke SKU produk lain. Cukup pakai spesifikasi di bagian B dan input sebagai produk baru bila di Odoo tidak ada yang sesuai persis. SKU hanya dipakai untuk produk katalog di bagian A.
 
-Catatan: layout masih bisa direvisi pemilik proyek. Qty dan ukuran mengikuti v32.
+Catatan: layout masih bisa direvisi pemilik proyek. Qty dan ukuran mengikuti v33.
 
 ## A. Produk katalog (pakai SKU Odoo)
 
@@ -13,13 +13,13 @@ Catatan: layout masih bisa direvisi pemilik proyek. Qty dan ukuran mengikuti v32
 | 1 | CRW-1040 | Kompor Kwali Range High Pressure Crown KT-01 | 2 | 43 × 52 × 60 cm; daya perlu dikonfirmasi |
 | 2 | TGR1106 | Paket regulator High pressure | 2 | satu per KT-01 |
 | 3 | CRW-1030 | Kompor Gas 2 Tungku (STV-2) | 1 | + stand opsional STV-2 (308 × 689 × 587 mm), diputar 90° |
-| 4 | TGR1105 | Paket regulator Low pressure | 1 | untuk STV-2; fryer menyesuaikan tipe |
+| 4 | TGR1105 | Paket regulator Low pressure | 3 | untuk STV-2, deep fryer, dan noodle cooker (gas tekanan rendah) |
 | 5 | GTR2195 | Gas Deep Fryer Table Top GETRA GF-73 | 1 | tipe belum final; alternatif GTR2194 GF-71, GTR2196 GF-101G, GTR2197 GF-102G |
-| 6 | SVN-022 | WASTAFEL DOUBLE SINK/BASIN 120 | 1 | 1200 × 600 × 800 + splash 110 |
+| 6 | X TGR1036 | Kitchen Basin/Sink 2mata + 2 Keran (Hot/Cold) (HEAVY DUTY) | 1 | 1200 × 600 × 800 (sesuai penawaran S00482) |
 | 7 | CRW-1002 | Grease Trap w/Strainer w/Cover Top (Fotec S/S 201) | 1 | saluran buang sink |
-| 8 | ADC006 | Wall Exhaust Fan 16 Inch | 1 | fan exhaust 16 inci (Ø406 mm) di lubang dinding kanan; debit dan daya konfirmasi vendor; alternatif MHM1014 Fan 16 inch (low noise) |
+| 8 | MHM1009 | Fan Cke 14 Inch | 1 | fan exhaust 14 inci (Ø356 mm) di lubang dinding kanan (sesuai penawaran S00482); debit dan daya konfirmasi vendor |
 | 9 | GEA0221 | S/S Commercial Refrigerated Cabinet Upright Chiller GEA URC-550-2DX | 1 | dimensi tidak ada di Odoo |
-| 10 | CRW-1019 | Instalasi Gas Pipa 5m | 1 | jarak area gas ke jalur masak disesuaikan |
+| 10 | PTY1199 | Instalasi Gas | 1 | sesuai penawaran S00482 |
 | 11 | ACL1003 | Alat Pemadam Api (APAR) | 1 | jumlah sesuai kebutuhan |
 | 12 | JTN-1005 | Food Holding Warmer Countertop (Patty & Bun) | 1 | pass warmer, opsional |
 
@@ -52,5 +52,5 @@ Tidak dipakai lagi di jalur masak: kompor tanam, kompor Rinnai, kulkas 2 pintu, 
 
 - HPP vendor untuk barang custom: tidak ada di sesi layout. Isi dari acuan HKA dan vendor.
 - Ukuran fryer dan noodle cooker adalah perkiraan; Odoo tidak mencantumkan dimensinya.
-- Fan 16 inci: ADC006 Wall Exhaust Fan 16 Inch; debit dan daya konfirmasi vendor.
+- Fan 14 inci: MHM1009 Fan Cke 14 Inch sesuai penawaran S00482; debit dan daya konfirmasi vendor.
 - Pintu kanan direkomendasikan ditutup permanen (usulan ke Ibu Hasta sebagai owner); lubang ducting di dinding kanan perlu pembobolan dan izin.
