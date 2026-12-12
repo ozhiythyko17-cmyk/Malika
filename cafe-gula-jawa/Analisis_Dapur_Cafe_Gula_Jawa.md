@@ -1,5 +1,5 @@
 # Analisis Dapur Cafe Gula Jawa, Sidoarjo
-Bahan presentasi (disimpan lengkap; versi slide akan dibuat saat diminta). Versi 39 (model deep fryer GF-73 dengan 2 tangki dan 2 keranjang mirip foto produk; open cabinet HKA1064 64 cm dan hood 2,9 m sesuai penawaran terbaru; kabinet sink HKA1063 61 cm sesuai penawaran; jarak hotline: fryer ke KT-01 10 cm, antar KT-01 20 cm, KT-01 ke STV-2 20 cm; kulkas klien existing dikembalikan; layout mengikuti penawaran S00482 sepenuhnya: sink dan kabinet sink tinggi 800 mm, hood 2,5 m, fan 14 inci, chiller dan pass warmer dihapus karena tidak ada di penawaran; mengikuti penawaran S00482: fan 14 inci, sink TGR1036, instalasi gas PTY1199, regulator LP 3; kode open cabinet mengikuti S00482 terbaru; kartu produk custom di layout memakai kode HKA dari S00482; isi kabinet counter dibagi 2: kanan 3 susun, kiri 2 susun dengan shelf bisa dilepas; meja counter kayu diganti kabinet stainless 4 pintu sliding; kabinet sink 2 pintu sliding; deep fryer dan noodle cooker berjajar di dinding belakang di atas meja khusus tinggi 500 mm; hotline merapat ke dinding kanan; tepi depan hood 1.800 mm dari lantai; ducting 350 × 350 mm, 2 riser, atas ducting ±150 mm dari plafon; fan exhaust 16 inci; end ducting persegi miring seperti Bu Rini): referensi produk memakai data dan foto Odoo; daya kompor dikoreksi sesuai Odoo; STV-2 diputar 90°; kabinet sliding door di kanan dihapus; deep fryer dan noodle cooker berjajar di dinding belakang di atas meja stainless khusus (tinggi 500 mm); hood sampai dinding kanan; pintu kanan direkomendasikan ditutup; rak besi dan meja piring kotor dibuang; freezer box dipindah ke bekas posisi rak; kabinet bawah sink ±0,92 m sampai meja fryer dan noodle cooker, jalur masak merapat ke dinding kanan; tong sampah kanan dihapus; kelompok jenis makanan ditambahkan (bagian 4A).
+Bahan presentasi dan analisis lengkap (versi final untuk meeting; layout 3D rekomendasi v39, penawaran S00482). Slide presentasi dibuat terpisah dari dokumen ini.
 
 Dasar analisis: model 3D kondisi existing (v26), foto survey, dan data ukuran dari survey. Ini bukan hasil pengamatan operasional langsung. Tanda **[perkiraan]** berarti angkanya perkiraan saya, belum diukur atau diverifikasi.
 
@@ -48,16 +48,16 @@ Perabot menempati sekitar **45% luas lantai** (±5,7 m² dari 12,6 m²). Lorong 
 ## 4A. Kelompok jenis makanan dan beban per stasiun
 Sumber: tangkapan layar menu dari PIC (terpotong, hanya kategori "Burger - Mie - Nasi Goreng" dan "Makanan Khas - Tradisional"; minuman dan menu lain belum dinilai). Cara masak beberapa menu (misalnya Bakmi Ori dan Bakmi Jukut: goreng atau kuah) perlu dikonfirmasi ke dapur.
 
-| Kelompok | Menu (dari screenshot) | Cara masak | Stasiun di layout v13 | Risiko saat 20 pesanan |
+| Kelompok | Menu (dari screenshot) | Cara masak | Stasiun di layout rekomendasi | Risiko saat 20 pesanan |
 |---|---|---|---|---|
 | A. Goreng wok | Nasi Goreng 63 (telur ceplok, ayam); Bakmi Ori (+pangsit), Bakmi Ayam Yakiniku, Bakmi Daging Sapi, Bakmi Jukut (+sayur kering) bila digoreng | tumis api besar, 1 porsi per giliran | 2 wok Crown KT-01 | Rendah sampai sedang: dua juru masak wok bisa bersamaan |
 | B. Mie rebus dan kuah | Bakmi Ayam Rebus; Lontong Mie; mie yang direbus sebelum digoreng | rebus mie per porsi, siram kuah | **Gas noodle cooker top table 4 basket** (di atas meja khusus di dinding belakang, di kiri deep fryer, paling dekat sink) + STV-2 untuk kuah | Sedang: 4 basket = 4 porsi sekaligus; dekat sink sehingga air bersih dan saluran buang lebih mudah |
 | C. Sayur berkuah santan | Sayur Lodeh Telur, Sayur Lodeh Empal (+nasi/lontong) | dimasak dalam panci besar sebelumnya, ditahan hangat, disajikan per porsi | STV-2 (2 tungku); belum ada penahan panas khusus | Sedang: butuh bain-marie atau panci penahan panas supaya tungku tidak terpakai terus |
-| D. Pecel dan gado-gado | Pecel Peyek, Pecel Telur, Pecel Empal (+nasi/lontong); Gado-Gado | rebus sayur, rakit dingin, siram bumbu kacang | STV-2 untuk rebus sayur; meja stainless melintang untuk perakitan | Sedang: perebusan sayur berebut dengan kelompok B dan C |
+| D. Pecel dan gado-gado | Pecel Peyek, Pecel Telur, Pecel Empal (+nasi/lontong); Gado-Gado | rebus sayur, rakit dingin, siram bumbu kacang | STV-2 untuk rebus sayur; kabinet sink dan kabinet counter untuk perakitan | Sedang: perebusan sayur berebut dengan kelompok B dan C |
 | E. Nasi dan lauk | Nasi Bali Telur, Nasi Bali Empal (dan sejenisnya) | nasi + lauk goreng atau bumbu | rice cooker atau penghangat nasi (belum ada di layout), fryer untuk lauk | Sedang: tempat nasi belum ditentukan |
 | F. Lauk goreng dan pelengkap | Telur ceplok, empal, peyek, pangsit, kerupuk | goreng rendam atau di wajan | Deep fryer top table (di atas meja khusus di dinding belakang, di kanan noodle cooker, di sebelah wok) | Rendah sampai sedang: banyak bisa disiapkan sebelumnya |
 | G. Panggang datar | Burger Beef (100 gr daging) | panggang patty di griddle, bun dipanaskan | **belum ada alat** (opsi di Odoo: griddle countertop Crown RQP-400 `CRW-1060`, penghangat patty dan bun `JTN-1005`) | Tinggi bila burger sering dipesan |
-| H. Nasi, lontong, dan bumbu | Nasi, lontong, bumbu pecel/kacang, kuah | disiapkan sebelumnya | chiller upright, freezer, kabinet bawah | Rendah bila disiapkan sebelum jam ramai |
+| H. Nasi, lontong, dan bumbu | Nasi, lontong, bumbu pecel/kacang, kuah | disiapkan sebelumnya | kulkas klien, freezer box, kabinet bawah | Rendah bila disiapkan sebelum jam ramai |
 
 Kesimpulan awal: menu goreng (A, F) paling aman. Kelompok yang paling perlu perhatian saat ramai adalah B, C, dan D (semuanya memakai air panas dan kuah), E (nasi), dan G (burger, belum ada alatnya).
 
@@ -91,31 +91,47 @@ Peralatan baru yang diusulkan (data dari Odoo, sumber utama):
 - Penguapan tabung 12 kg yang terus-menerus kira-kira 1–1,5 kg/jam **[patokan umum, belum diverifikasi]**. Untuk ≈ 2,6 kg/jam perlu minimal 2 tabung dalam manifold (atau suplai terpusat), dengan regulator sesuai tekanan masing-masing kompor.
 - Pengukuran yang disarankan: tekanan dinamis di ujung selang tiap kompor dengan semua tungku menyala, tekanan keluar regulator, panjang dan diameter selang, jumlah percabangan, ukuran tabung.
 
-## 6. Layout rekomendasi (file 3D: REKOMENDASI v13)
-Arahan dari pemilik proyek: perabot existing boleh diganti, termasuk kompor yang jelas menghambat. Freezer lama tidak dibuang dan freezer upright tidak dipakai. Rak besi dan meja piring kotor dibuang; freezer box dipindah ke bekas posisi rak besi. Dinding belakang dari exhaust sampai dinding kiri: kabinet bawah tertutup biasa yang menyambung dengan sink, open cabinet di atas, dan rak piring di atas sink di bawah kabinet. Kompor tidak banyak: 2 unit Crown KT-01, kompor stove 2 tungku Crown, dan deep fryer gas top table. Referensi produk memakai data dan foto dari Odoo.
+## 6. Layout rekomendasi (file 3D: REKOMENDASI v39)
+Arahan pemilik proyek: perabot existing boleh diganti, termasuk kompor yang jelas menghambat. Kulkas 2 pintu milik klien tidak diganti dan tetap di posisi semula. Freezer box 300 L dipakai ulang dan dipindah ke bekas posisi rak besi. Rak besi, meja piring kotor, kompor tanam, kompor Rinnai, meja belakang 3,9 m, dan meja counter kayu dibuang. Isi layout mengikuti penawaran S00482 (bagian 7).
 
-Di file 3D, tiap produk bisa diklik (atau diketuk di HP) untuk melihat foto produk dari Odoo, kode dan nama Odoo, qty, tingkat kecocokan, ukuran, fungsi, alasan penempatan, catatan, dan kebutuhan utilitas. Layout kondisi existing versi terakhir disimpan terpisah (EXISTING FINAL v26).
+Di file 3D, tiap produk bisa diklik (atau diketuk di HP) untuk melihat info produk. Layout kondisi existing versi terakhir disimpan terpisah (EXISTING FINAL v26).
 
 Prinsip: pisahkan zona sehingga alur berjalan dari kiri-depan (penerimaan) ke belakang (cuci, prep, masak) ke kanan-depan (plating dan serah-terima).
 
 | Zona | Isi | Ukuran |
 |---|---|---|
-| Penerimaan dan gudang (depan kiri) | freezer box 300 L existing dipindah ke sudut depan kiri (bekas rak besi), chiller upright stainless rapat ke meja counter | freezer ±1.114 × 616 × 847; chiller ±600 × 700 × 1.900 (perkiraan) |
-| Cuci dan prep (dinding belakang sisi kiri dan dinding kiri) | meja cuci stainless 2 bak; kabinet bawah tertutup (2 pintu sliding, ±920 mm, sampai meja noodle cooker dan deep fryer) menyambung sink dengan top menerus; open cabinet atas di atas sink dan di atas meja prep (bawah 1.550 mm); rak piring 2 tingkat di atas sink | meja cuci 1.200 × 600 × 850; kabinet bawah ±920 × 600 × 850; open cabinet atas 1.200 + ±700 × 300 × 650; rak piring ±1.040 × 260 |
-| Masak (belakang kanan) | 2 unit Crown KT-01 (43 × 52 × 60 cm), Crown STV-2 di atas stand (702 × 305 × 349 + stand 587) yang diputar 90° (sisi panjang searah kedalaman, knob menghadap kanan),  satu exhaust hood ±2.680 × 850 mm, tinggi belakang 500 mm dan depan 250 mm (bawah miring dari belakang ke depan, atas lurus), tepi depan bawah 1.800 mm dari lantai (dari kiri meja noodle cooker dan deep fryer sampai dinding kanan); hotline (2 × KT-01 dan STV-2) merapat ke dinding kanan; **ducting BJLS kotak seperti layout Bu Rini: 2 riser 350 × 350 mm menyatu ke 1 jalur utama 350 × 350 mm, keluar lewat 1 lubang di dinding kanan dengan axial fan 14 inci (Ø356 mm) di sisi luar**; **meja stainless khusus** ±1.250 × 600 × 500 (tinggi 500 mm) di dinding belakang di antara kabinet sink dan hotline, dengan **gas noodle cooker top table 4 basket** (±600 × 550 × 400) di kiri dan **deep fryer GF-73** (±550 × 520 × 400) di kanannya, berjajar; **open cabinet atas dinding kanan** ±1.020 × 300 × 650 (bawah 1.550 mm) di depan hotline, di antara ujung hood dan meja counter | |
-| Plating dan serah-terima (depan kanan) | kabinet counter stainless (pengganti meja counter kayu) dan jendela lipat, pass warmer opsional | 2.000 × 700 × 1.000 |
-| Penyimpanan beku | freezer box 300 L existing, di sudut depan kiri (lihat atas); di posisi baru ini freezer tidak menutupi pintu kanan | |
+| Penerimaan (depan kiri) | freezer box 300 L existing di sudut depan kiri (bekas rak besi); kulkas 2 pintu klien di samping kabinet counter, celah ±300 mm | freezer ±1.114 × 616 × 847; kulkas ±600 × 650 × 1.750 (perkiraan) |
+| Cuci dan prep (belakang kiri) | meja cuci 2 bak, kabinet sink 2 pintu sliding menerus dengan sink (tinggi 800 mm), open cabinet gantung di atas sink dan di atas meja prep, rak piring gantung 2 tingkat | sink 1.200 × 600 × 800; kabinet 610 × 600 × 800; open cabinet 1.200 dan 640 × 300 × 650; rak piring 1.040 × 260 |
+| Masak (belakang tengah sampai kanan) | meja stainless 500 mm dengan noodle cooker 4 basket (kiri) dan deep fryer 2 tangki (kanan), lalu 2 wok Crown KT-01 dan kompor 2 tungku STV-2 (diputar 90°) merapat ke dinding kanan; satu hood menutup semuanya | meja 1.250 × 600 × 500; hood ±2.900 × 850 |
+| Serah-terima (depan kanan) | kabinet counter stainless menggantikan meja kayu, jendela lipat 4 daun tetap | 2.000 × 700 × 1.000; kanan 3 susun, kiri 2 susun (shelf bisa dilepas) |
 
-Hal yang perlu dipertimbangkan:
-- **Rekomendasi ke Ibu Hasta (owner): pintu kanan ditutup permanen.** Pintu kanan tidak lagi tertutup meja, tetapi open cabinet atas di dinding kanan berada tepat di depannya (bawah 1.550 mm) dan hotline merapat ke dinding kanan, jadi pintu itu praktis tidak terpakai. Konsekuensi yang perlu disampaikan bila pintu ditutup: jalur keluar kedua hilang (tersisa pintu depan 775 mm dan bukaan counter), padahal ada gas bertekanan di ruangan; sebagai penggantinya disarankan detektor gas, katup penutup gas yang mudah dijangkau, dan APAR dekat pintu depan. Bagian atas freezer (±847 mm) sedikit menyentuh bawah jendela kiri (±840 mm), dan tutupnya membuka ke arah ruangan.
-- **Meja piring kotor dan lubang sampah dibuang.** Piring kotor masuk langsung ke sink; sisa makanan tidak punya tempat buang khusus di dekat sink. Tong sampah di ujung kanan jalur masak dihapus; tambahkan tong sampah di tempat lain bila perlu.
-- **Meja khusus noodle cooker dan deep fryer** di dinding belakang, tinggi 500 mm: noodle cooker di kiri (dekat sink, air bersih dan saluran buang lebih mudah), deep fryer di kanan (dekat wok), berjajar dan seluruhnya di bawah hood. Deep fryer jauh dari sink sehingga percikan air tidak mengenai minyak; tetap pasang sekat percik dan filter minyak. Kabinet bawah sink dipendekkan menjadi ±920 mm karena meja ini berada di antara kabinet dan hotline.
-- **Ducting seperti layout Bu Rini** (2 riser menyatu ke 1 jalur utama, 1 lubang dinding, 1 axial fan 14 inci, disusul end ducting persegi penutup fan 500 × 460 mm, panjang 500 mm (sisi atas 500, sisi bawah 350, ujung miring, tanpa jaring; seperti Bu Rini)): seluruh ducting (riser dan jalur utama) 350 × 350 mm sesuai permintaan untuk kasus ini (di Bu Rini jalur utama 500 × 500); sisi atas ducting ±150 mm dari plafon, dan 2 riser berjarak renggang di atas meja noodle cooker dan deep fryer dan di atas hotline; riser tidak melewati balok plafon (x = 0). Perlu pembobolan dinding kanan, izin pemilik gedung, cek arah buang asap/bau, serta cek debit hisap axial fan 14 inci.
-- **Tidak ada pendingin di area prep.** Bahan dingin hanya di chiller upright di depan, ±2 m dari wok.
-- Dimensi dan daya deep fryer, serta dimensi chiller upright, tidak ada di Odoo; ukuran di model perkiraan.
-- Daya KT-01 tidak ada di Odoo; angka 50 kW dari pemilik proyek tidak cocok dengan data KS-01 di Odoo (≈ 8 kW). Konfirmasi ke supplier sebelum menghitung gas dan hood.
-- Hood dan kapasitas hisap dihitung ulang untuk beban panas jalur masak baru (≈ 34 kW tanpa fryer, bila KT-01 ≈ 8 kW), plus udara pengganti.
-- Detektor gas, katup tutup darurat, dan sistem pemadam di saluran hood tidak ada padanannya di Odoo (lihat bagian 7).
+### Susunan area masak
+- Jarak (arahan pemilik): deep fryer ke KT-01 10 cm, antar KT-01 20 cm, KT-01 ke STV-2 20 cm.
+- Semua alat masak berada seluruhnya di bawah hood. Noodle cooker di kiri dekat sink (air bersih dan saluran buang), deep fryer dekat wok dan jauh dari sink supaya percikan air tidak mengenai minyak; pasang sekat percik dan filter minyak.
+- Hood: ±2,9 m × 850 mm, tinggi belakang 500 mm dan depan 250 mm (bawah miring dari belakang ke depan, atas lurus), tepi depan bawah 1.800 mm dari lantai.
+- Ducting BJLS kotak 350 × 350 mm: 2 riser berjarak renggang menyatu ke 1 jalur utama, keluar lewat 1 lubang di dinding kanan dengan axial fan 14 inci di luar, ditutup end ducting persegi 500 × 460 mm (atas 500, bawah 350, ujung miring, tanpa jaring). Sisi atas ducting ±150 mm dari plafon (2.741 mm). Riser tidak melewati balok plafon (x = 0).
+
+### Hal yang perlu dipertimbangkan
+- **Pintu kanan: rekomendasi ke Ibu Hasta (owner) untuk ditutup permanen.** Open cabinet atas di dinding kanan dan hotline yang merapat ke dinding kanan membuat pintu itu praktis tidak terpakai. Bila ditutup, jalur keluar kedua hilang (tersisa pintu depan 775 mm dan bukaan counter), padahal ada gas bertekanan di ruangan; disarankan detektor gas, katup tutup gas yang mudah dijangkau, dan APAR dekat pintu depan.
+- **Lubang ducting di dinding kanan** perlu pembobolan dan izin pemilik gedung, serta cek arah buang asap dan bau.
+- **Meja piring kotor dan tong sampah kanan dibuang.** Piring kotor masuk langsung ke sink; sisa makanan tidak punya tempat buang khusus di dekat sink, jadi tambahkan tong sampah di tempat lain bila perlu.
+- **Tidak ada pendingin tambahan di area prep.** Bahan dingin memakai kulkas klien dan freezer box existing. Chiller upright tidak termasuk penawaran dan tidak digambar.
+- **Bagian atas freezer (±847 mm)** sedikit menyentuh bawah jendela kiri (±840 mm); tutup freezer membuka ke arah ruangan.
+- Dimensi dan daya deep fryer dan noodle cooker tidak ada di data produk; ukuran di model perkiraan.
+- Daya KT-01 tidak tertulis; angka 50 kW dari pemilik proyek tidak cocok dengan data KS-01 (≈ 8 kW). Konfirmasi ke supplier sebelum menghitung gas dan hood.
+- Hood dan kapasitas hisap fan 14 inci dihitung ulang untuk beban panas jalur masak baru (≈ 34 kW tanpa fryer dan noodle cooker, bila KT-01 ≈ 8 kW), plus udara pengganti.
+- Detektor gas, katup tutup darurat, dan sistem pemadam di saluran hood belum masuk penawaran.
+- Burger dan tempat nasi belum punya stasiun di layout.
+
+### 6A. Perkiraan dampak kapasitas
+| Ukuran | Dapur lama | Layout baru | Naik |
+|---|---|---|---|
+| Daya api | 4 tungku rumahan, ±13–15 kW | 2 × KT-01 (±16 kW) + STV-2 (17,6 kW) ≈ 34 kW, belum termasuk fryer dan noodle cooker | ±2,3–2,6× |
+| Titik masak bersamaan | 4 tungku serba guna | 2 wok + 2 tungku STV-2 + 4 basket mie + 2 tangki fryer = 10 titik | ±2,5× |
+| Tungku di bawah hood | 2 dari 4 | semua | |
+| Waktu per porsi wok | api rumahan | api tekanan tinggi | ±1,5–2× lebih cepat |
+
+Perkiraan keseluruhan: **±2–2,5 kali** pada jam ramai. Ini hitungan dari alat dan asumsi waktu masak, bukan angka ukur. Daya KT-01 (±8 kW) diambil dari data produk sekelas; daya fryer dan noodle cooker belum termasuk. Angka pasti butuh jumlah kru saat ramai dan 5 menu terlaris.
 
 ## 7. Daftar peralatan untuk Sales Order (mengikuti penawaran S00482)
 Tanpa harga. Jarak di area hotline (sesuai perintah pemilik): deep fryer ke KT-01 10 cm, antar KT-01 20 cm, KT-01 ke STV-2 20 cm. Daftar ini mengikuti isi penawaran S00482 (Cafe Gulo Jowo, Ibu Hasta) yang dibuat sesuai perintah pemilik proyek. Layout 3D disesuaikan dengan penawaran ini.
@@ -150,7 +166,7 @@ Tidak dipakai lagi di jalur masak: kompor tanam, kompor Rinnai, meja belakang 3,
 1. Menu terlaris saat 20 pesanan bersamaan, dan jumlah kru saat ramai.
 2. Bagian yang paling sering macet menurut PIC.
 3. Tekanan gas terukur (Pa) dan tipe regulator, selang, serta ukuran tabung.
-4. Daya KT-01 (kW atau BTU/jam) dan konfirmasi angka 50 kW; dimensi dan daya deep fryer; dimensi chiller upright.
+4. Daya KT-01 (kW atau BTU/jam) dan konfirmasi angka 50 kW; dimensi dan daya deep fryer; ukuran pasti kulkas klien.
 5. Arah buka pintu kanan dan pintu depan, ukuran pasti kulkas, freezer, hood, dan meja.
 
 ## 9. Sumber
