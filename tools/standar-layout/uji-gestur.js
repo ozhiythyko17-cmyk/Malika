@@ -2,17 +2,18 @@ const {chromium}=require('playwright');
 const files=process.argv.slice(2);
 (async()=>{const b=await chromium.launch({args:['--use-gl=swiftshader','--enable-unsafe-swiftshader','--no-sandbox']});
 for(const f of files){
- const ctx=await b.newContext({viewport:{width:900,height:800},hasTouch:true});const p=await ctx.newPage();
+ const ctx=await b.newContext({viewport:{width:700,height:600},hasTouch:true});const p=await ctx.newPage();
  const errs=[];p.on('pageerror',e=>errs.push(e.message));
- await p.goto('file://'+f);await p.waitForTimeout(3500);
+ await p.goto('file://'+f);await p.waitForTimeout(6000);
  const ok=await p.evaluate(()=>{if(!window.THREE)return false;const o=THREE.PerspectiveCamera.prototype.lookAt;THREE.PerspectiveCamera.prototype.lookAt=function(x,y,z){window.__lc={pos:this.position.clone(),tgt:(x&&x.isVector3)?x.clone():new THREE.Vector3(x,y,z)};return o.apply(this,arguments);};return true;});
  if(!ok){console.log(f.split('/').pop(),'THREE tidak ditemukan');continue;}
- const st=async()=>{await p.waitForTimeout(250);return p.evaluate(()=>{const l=window.__lc;if(!l)return null;const d=l.pos.clone().sub(l.tgt);return {az:Math.atan2(d.x,d.z),dist:d.length(),tgt:[l.tgt.x,l.tgt.y,l.tgt.z]};});};
+ const st=async()=>{await p.waitForTimeout(500);return p.evaluate(()=>{const l=window.__lc;if(!l)return null;const d=l.pos.clone().sub(l.tgt);return {az:Math.atan2(d.x,d.z),dist:d.length(),tgt:[l.tgt.x,l.tgt.y,l.tgt.z]};});};
  const cdp=await ctx.newCDPSession(p);
  const touch=async(type,pts)=>cdp.send('Input.dispatchTouchEvent',{type,touchPoints:pts.map((q,i)=>({x:q[0],y:q[1],id:i}))});
  const diff=(a,b)=>({daz:+(b.az-a.az).toFixed(3),ddist:+(b.dist-a.dist).toFixed(3),dtgt:+Math.hypot(b.tgt[0]-a.tgt[0],b.tgt[1]-a.tgt[1],b.tgt[2]-a.tgt[2]).toFixed(3)});
  const R={};
- const cx=450,cy=420;
+ const cx=350,cy=330;
+ await p.mouse.move(cx,cy);await p.mouse.wheel(0,1);await p.waitForTimeout(600);
  let a=await st();if(!a){console.log(f.split('/').pop(),'kamera tidak terbaca');continue;}
  // 1 jari
  await touch('touchStart',[[cx,cy]]);for(let i=1;i<=12;i++)await touch('touchMove',[[cx+i*10,cy]]);await touch('touchEnd',[]);let b2=await st();R.satuJari=diff(a,b2);a=b2;
