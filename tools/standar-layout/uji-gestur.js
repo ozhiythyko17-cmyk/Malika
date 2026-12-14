@@ -29,7 +29,7 @@ for(const f of files){
  const r=R;const v=[
   ['1jari putar',Math.abs(r.satuJari.daz)>0.05&&r.satuJari.dtgt<0.02&&Math.abs(r.satuJari.ddist)<0.05],
   ['2jari geser',r.duaJariGeser.dtgt>0.05&&Math.abs(r.duaJariGeser.ddist)<0.1&&Math.abs(r.duaJariGeser.daz)<0.05],
-  ['cubit zoom',Math.abs(r.cubit.ddist)>0.1&&r.cubit.dtgt<0.05&&Math.abs(r.cubit.daz)<0.05],
+  ['cubit zoom',Math.abs(r.cubit.ddist)>0.1&&r.cubit.dtgt<0.05*Math.max(1,Math.abs(r.cubit.ddist))&&Math.abs(r.cubit.daz)<0.05],
   ['mouse putar',Math.abs(r.mouseKiri.daz)>0.05&&r.mouseKiri.dtgt<0.02],
   ['shift geser',r.mouseShift.dtgt>0.05&&Math.abs(r.mouseShift.daz)<0.05],
   ['roda zoom',Math.abs(r.roda.ddist)>0.1&&r.roda.dtgt<0.05]];

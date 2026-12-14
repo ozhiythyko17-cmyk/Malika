@@ -186,8 +186,8 @@ body.walk .panel{display:none!important}
   <div class="toggles">
     <button class="chipbtn" id="tWall" aria-pressed="true">Dinding</button>
     <button class="chipbtn" id="tLabels" aria-pressed="false">Nomor alat</button>
-    <button class="chipbtn" id="tDims" aria-pressed="true">Ukuran ruang</button>
-    <button class="chipbtn" id="tLKT" aria-pressed="true" title="Semua angka survey (LKT) dalam mm, dibaca dari model. Merah = hasil survey, oranye = belum diukur (asumsi)">Ukuran LKT (mm)</button>
+    <button class="chipbtn" id="tDims" aria-pressed="false">Ukuran ruang</button>
+    <button class="chipbtn" id="tLKT" aria-pressed="false" title="Semua angka survey (LKT) dalam mm, dibaca dari model. Merah = hasil survey, oranye = belum diukur (asumsi)">Ukuran LKT (mm)</button>
     <button class="chipbtn" id="tNotes" aria-pressed="false">Keterangan</button>
     <button class="chipbtn" id="tSim" aria-pressed="true">Api &amp; asap</button>
     <button class="chipbtn" id="tWind" aria-pressed="true">Angin</button>
@@ -1994,7 +1994,7 @@ function setMode(m){
 }
 bView.addEventListener('click',()=>setMode('view'));
 bWalk.addEventListener('click',()=>{setMode('walk');});
-let showLabels=false,showDims=true,showNotes=false,showLKT=true;
+let showLabels=false,showDims=false,showNotes=false,showLKT=false;
 const tL=document.getElementById('tLabels'),tD=document.getElementById('tDims'),tT=document.getElementById('tTop'),tN=document.getElementById('tNotes');
 tN.addEventListener('click',()=>{showNotes=!showNotes;tN.setAttribute('aria-pressed',showNotes);});
 tL.addEventListener('click',()=>{showLabels=!showLabels;tL.setAttribute('aria-pressed',showLabels);});

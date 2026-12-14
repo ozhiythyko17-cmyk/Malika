@@ -181,8 +181,8 @@ body.walk .panel{display:none!important}
 <section class="pop glass" id="pOpt" aria-label="Pengaturan tampilan">
   <div class="toggles">
     <button class="chipbtn" id="tWall" aria-pressed="true">Dinding</button>
-    <button class="chipbtn" id="tLabels" aria-pressed="true">Nomor alat</button>
-    <button class="chipbtn" id="tDims" aria-pressed="true">Ukuran ruang</button>
+    <button class="chipbtn" id="tLabels" aria-pressed="false">Nomor alat</button>
+    <button class="chipbtn" id="tDims" aria-pressed="false">Ukuran ruang</button>
     <button class="chipbtn" id="tSim" aria-pressed="true">Api &amp; asap</button>
     <button class="chipbtn" id="tWater" aria-pressed="true">Air</button>
     <button class="chipbtn" id="tGas" aria-pressed="true">Pipa gas</button>
@@ -1413,7 +1413,7 @@ function dimTag(text,pos){const el=document.createElement('div');el.className='d
   dLine([RW+0.45,y,7.5],[RW+0.45,y,10.5]);dTick([RW+0.45,y,10.5],'z');dimTag('3,00 m',[RW+0.45,y+0.05,9.0]);
   dimTag('Dapur',[4.5,0.05,1.7]);dimTag('Area cuci piring',[6.0,0.05,9.2]);
 })();
-dimLines.visible=true;
+dimLines.visible=false;
 
 /* ---------- Daftar alat ---------- */
 const listEl=document.getElementById('list'),rowEls={};
@@ -1556,7 +1556,7 @@ Object.keys(pops).forEach(k=>{const b=document.getElementById(k);b.addEventListe
   Object.keys(pops).forEach(j=>{document.getElementById(j).setAttribute('aria-pressed','false');pops[j].classList.remove('show');});
   if(on){b.setAttribute('aria-pressed','true');pops[k].classList.add('show');}});});
 function toggle(id,fn){const b=document.getElementById(id);b.addEventListener('click',()=>{const on=b.getAttribute('aria-pressed')!=='true';b.setAttribute('aria-pressed',on);fn(on);});}
-let showTags=true,showDims=true;
+let showTags=false,showDims=false;
 toggle('tWall',on=>{WALLS.forEach(w=>w.visible=on);});
 toggle('tLabels',on=>{showTags=on;});
 toggle('tDims',on=>{showDims=on;dimLines.visible=on;});

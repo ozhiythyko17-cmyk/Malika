@@ -181,13 +181,13 @@ body.walk .panel{display:none!important}
 <section class="pop glass" id="pOpt" aria-label="Pengaturan tampilan">
   <div class="toggles">
     <button class="chipbtn" id="tWall" aria-pressed="true">Dinding</button>
-    <button class="chipbtn" id="tLabels" aria-pressed="true">Nomor alat</button>
-    <button class="chipbtn" id="tDims" aria-pressed="true">Ukuran ruang</button>
+    <button class="chipbtn" id="tLabels" aria-pressed="false">Nomor alat</button>
+    <button class="chipbtn" id="tDims" aria-pressed="false">Ukuran ruang</button>
     <button class="chipbtn" id="tSim" aria-pressed="true">Api &amp; asap</button>
     <button class="chipbtn" id="tGas" aria-pressed="true">Pipa gas</button>
     <button class="chipbtn" id="tPerson" aria-pressed="false">Orang (skala)</button>
     <button class="chipbtn" id="tRoof" aria-pressed="false">Atap</button>
-    <button class="chipbtn" id="tCrew" aria-pressed="true" title="Hijau 90 cm atau lebih, oranye 70 sampai 89 cm, merah kurang dari 70 cm">Jalan crew</button>
+    <button class="chipbtn" id="tCrew" aria-pressed="false" title="Hijau 90 cm atau lebih, oranye 70 sampai 89 cm, merah kurang dari 70 cm">Jalan crew</button>
     <button class="chipbtn" id="tGap" aria-pressed="false">Jarak antar alat</button>
     <button class="chipbtn" id="tFront" aria-pressed="false">Dinding depan tembus pandang</button>
   </div>
@@ -1169,7 +1169,7 @@ function dimTag(text,pos){const el=document.createElement('div');el.className='d
   dLine([3.86,2.32,0.075],[3.86,2.32,3.075]);dTick([3.86,2.32,0.075],'z');dTick([3.86,2.32,3.075],'z');dimTag('Hood 3,00 m, depan 170 cm dari lantai',[3.86,2.32,1.575]);
   dimTag('Area cuci',[3.3,1.62,3.6]);dimTag('Got + grill',[3.85,0.12,1.5]);
 })();
-dimLines.visible=true;
+dimLines.visible=false;
 
 /* ---------- Daftar alat ---------- */
 const listEl=document.getElementById('list'),rowEls={};
@@ -1312,7 +1312,7 @@ Object.keys(pops).forEach(k=>{const b=document.getElementById(k);b.addEventListe
   Object.keys(pops).forEach(j=>{document.getElementById(j).setAttribute('aria-pressed','false');pops[j].classList.remove('show');});
   if(on){b.setAttribute('aria-pressed','true');pops[k].classList.add('show');}});});
 function toggle(id,fn){const b=document.getElementById(id);b.addEventListener('click',()=>{const on=b.getAttribute('aria-pressed')!=='true';b.setAttribute('aria-pressed',on);fn(on);});}
-let showTags=true,showDims=true,simOn=true;
+let showTags=false,showDims=false,simOn=true;
 toggle('tWall',on=>{WALLS.forEach(w=>w.visible=on);});
 toggle('tLabels',on=>{showTags=on;});
 toggle('tDims',on=>{showDims=on;dimLines.visible=on;});
@@ -1460,7 +1460,7 @@ new MutationObserver(()=>document.body.classList.toggle('editing',editOn())).obs
 /* ---------- Jarak antar alat dan jalan crew ---------- */
 const gapGroup=new THREE.Group();ROOM.add(gapGroup);
 const crewGroup=new THREE.Group();ROOM.add(crewGroup);
-const gapEls=[],crewEls=[];let gapOn=false,crewOn=true,gapQ=false;
+const gapEls=[],crewEls=[];let gapOn=false,crewOn=false,gapQ=false;
 const OBST=[{x0:-0.15,x1:0,z0:0,z1:RD},{x0:RW,x1:RW+0.15,z0:0,z1:RD},{x0:0,x1:RW,z0:-0.15,z1:0},{x0:0,x1:RW,z0:RD-0.1,z1:RD}];
 function rectOf(u){const yaw=u.g.rotation.y,e=extents(u,yaw);return {x0:u.g.position.x-e.ex,x1:u.g.position.x+e.ex,z0:u.g.position.z-e.ez,z1:u.g.position.z+e.ez};}
 const ovl=(a0,a1,b0,b1)=>Math.min(a1,b1)-Math.max(a0,b0);
