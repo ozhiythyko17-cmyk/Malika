@@ -3,7 +3,7 @@
 Idempoten: bila sudah ada, diganti dengan versi terbaru."""
 import sys,re,os
 here=os.path.dirname(os.path.abspath(__file__))
-js=open(os.path.join(here,'gestur-seragam.js')).read()
+js=open(os.path.join(here,'gestur-seragam.js')).read()+'\n'+open(os.path.join(here,'menu-ramping.js')).read()
 blok='<script id="standar-gestur">\n'+js+'\n</script>\n'
 for f in sys.argv[1:]:
     s=open(f,encoding='utf-8').read()
